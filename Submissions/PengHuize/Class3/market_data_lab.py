@@ -117,7 +117,7 @@ if __name__ == "__main__":
             and market_price <= boundary
         ):
             exercise_index = t
-            break    
+            break
     print(f"Number of periods: {periods}")
     print(f"P0: {timestamps[0]}, {prices[0]:.2f}")
     print(f"PN: {timestamps[-1]}, {prices[-1]:.2f}")
@@ -157,7 +157,7 @@ if __name__ == "__main__":
             f"Boundary at exercise:    "
             f"{exercise_boundary[exercise_index]:.2f}"
         )
-        print(f"Exercise payoff:         {exercise_payoff:.2f}")   
+        print(f"Exercise payoff:         {exercise_payoff:.2f}")
     assert d < gross_return < u
     assert 0.0 < q < 1.0
 

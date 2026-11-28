@@ -179,6 +179,7 @@ def write_csv(path: Path, rows):
         writer = csv.DictWriter(
             file,
             fieldnames=list(rows[0].keys()),
+            lineterminator="\n",
         )
         writer.writeheader()
         writer.writerows(rows)

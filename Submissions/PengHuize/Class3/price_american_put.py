@@ -168,7 +168,7 @@ if __name__ == "__main__":
     assert abs(test_boundary[1] - 80.0) < 1e-10
     assert abs(test_boundary[2] - 96.0) < 1e-10
 
-    print("Boundary test passed.")   
+    print("Boundary test passed.")
     numpy_value, numpy_boundary = price_american_put_numpy(
         s0=100.0,
         strike=100.0,
