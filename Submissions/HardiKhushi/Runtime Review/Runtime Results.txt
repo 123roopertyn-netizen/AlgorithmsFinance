@@ -1,0 +1,89 @@
+ASSIGNMENT 1 RUNTIME RESULTS
+
+Version A = baseline. Version B = revised.
+Input sizes are events per complete order-book replay.
+Overall times: average of five workload medians, in milliseconds.
+Each complete workload median uses 15 measured replays (3 seeds x 5 repeats).
+
+Student            Version     10,000 events (ms)    100,000 events (ms)
+-------------------------------------------------------------------------
+HardiKhushi        A                     2928.383 Incomplete (10s limit)
+HardiKhushi        B                       16.756                184.742
+LiuHaina           A                     3729.137 Incomplete (10s limit)
+LiuHaina           B                       15.028                168.413
+WelscherYannick    A                      942.463 Incomplete (10s limit)
+WelscherYannick    B                        7.719                 89.867
+
+RANKINGS (fastest first)
+10,000 events, Version A: 1. WelscherYannick (942.463 ms); 2. HardiKhushi (2928.383 ms); 3. LiuHaina (3729.137 ms)
+10,000 events, Version B: 1. WelscherYannick (7.719 ms); 2. LiuHaina (15.028 ms); 3. HardiKhushi (16.756 ms)
+100,000 events, Version A: No complete five-workload result; unranked.
+100,000 events, Version B: 1. WelscherYannick (89.867 ms); 2. LiuHaina (168.413 ms); 3. HardiKhushi (184.742 ms)
+
+PER-WORKLOAD MEDIAN RUNTIMES (milliseconds)
+
+Student            Version     Events Workload                   Runtime (ms)
+-------------------------------------------------------------------------------
+HardiKhushi        A           10,000 buildup                        4313.771
+HardiKhushi        A           10,000 cancel_churn                     12.046
+HardiKhushi        A           10,000 crowded                        4328.687
+HardiKhushi        A           10,000 mixed                           646.090
+HardiKhushi        A           10,000 sweep                          5341.320
+HardiKhushi        A          100,000 buildup          Incomplete (10s limit)
+HardiKhushi        A          100,000 cancel_churn                    122.179
+HardiKhushi        A          100,000 crowded          Incomplete (10s limit)
+HardiKhushi        A          100,000 mixed            Incomplete (10s limit)
+HardiKhushi        A          100,000 sweep            Incomplete (10s limit)
+HardiKhushi        B           10,000 buildup                          17.041
+HardiKhushi        B           10,000 cancel_churn                     13.370
+HardiKhushi        B           10,000 crowded                          15.705
+HardiKhushi        B           10,000 mixed                            18.052
+HardiKhushi        B           10,000 sweep                            19.613
+HardiKhushi        B          100,000 buildup                         192.587
+HardiKhushi        B          100,000 cancel_churn                    135.108
+HardiKhushi        B          100,000 crowded                         183.900
+HardiKhushi        B          100,000 mixed                           179.310
+HardiKhushi        B          100,000 sweep                           232.805
+LiuHaina           A           10,000 buildup                        5986.074
+LiuHaina           A           10,000 cancel_churn                     10.589
+LiuHaina           A           10,000 crowded                        5987.380
+LiuHaina           A           10,000 mixed                           852.268
+LiuHaina           A           10,000 sweep                          5809.376
+LiuHaina           A          100,000 buildup          Incomplete (10s limit)
+LiuHaina           A          100,000 cancel_churn                    107.086
+LiuHaina           A          100,000 crowded          Incomplete (10s limit)
+LiuHaina           A          100,000 mixed            Incomplete (10s limit)
+LiuHaina           A          100,000 sweep            Incomplete (10s limit)
+LiuHaina           B           10,000 buildup                          14.930
+LiuHaina           B           10,000 cancel_churn                     11.621
+LiuHaina           B           10,000 crowded                          13.929
+LiuHaina           B           10,000 mixed                            16.550
+LiuHaina           B           10,000 sweep                            18.109
+LiuHaina           B          100,000 buildup                         177.120
+LiuHaina           B          100,000 cancel_churn                    118.641
+LiuHaina           B          100,000 crowded                         166.675
+LiuHaina           B          100,000 mixed                           166.594
+LiuHaina           B          100,000 sweep                           213.033
+WelscherYannick    A           10,000 buildup                        1529.091
+WelscherYannick    A           10,000 cancel_churn                      8.851
+WelscherYannick    A           10,000 crowded                        1531.878
+WelscherYannick    A           10,000 mixed                           220.826
+WelscherYannick    A           10,000 sweep                          1421.669
+WelscherYannick    A          100,000 buildup          Incomplete (10s limit)
+WelscherYannick    A          100,000 cancel_churn                     88.105
+WelscherYannick    A          100,000 crowded          Incomplete (10s limit)
+WelscherYannick    A          100,000 mixed            Incomplete (10s limit)
+WelscherYannick    A          100,000 sweep            Incomplete (10s limit)
+WelscherYannick    B           10,000 buildup                           7.517
+WelscherYannick    B           10,000 cancel_churn                      6.214
+WelscherYannick    B           10,000 crowded                           6.599
+WelscherYannick    B           10,000 mixed                             9.010
+WelscherYannick    B           10,000 sweep                             9.254
+WelscherYannick    B          100,000 buildup                          95.333
+WelscherYannick    B          100,000 cancel_churn                     63.218
+WelscherYannick    B          100,000 crowded                          86.732
+WelscherYannick    B          100,000 mixed                            90.695
+WelscherYannick    B          100,000 sweep                           113.355
+
+Incomplete means a warmup or measured trial reached the 10-second limit.
+It is not a measured completion time. No overall rank is assigned if a workload is incomplete.

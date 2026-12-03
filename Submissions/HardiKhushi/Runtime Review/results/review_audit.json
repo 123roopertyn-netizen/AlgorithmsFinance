@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "configurations": 180,
+  "summary_cases": 60,
+  "successful_trials_including_warmups": 864,
+  "timeout_trials": 36,
+  "input_files": 30,
+  "input_events": 1650000,
+  "unchanged_source_and_fixture_files": 47,
+  "dashboard_data_exactly_matches_saved_summary": true,
+  "median_rank_and_final_state_checks": "passed",
+  "checked_utc": "2026-12-03T15:55:36.291093+00:00"
+}
