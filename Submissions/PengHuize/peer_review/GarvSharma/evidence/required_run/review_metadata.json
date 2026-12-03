@@ -1,0 +1,25 @@
+{
+  "reviewer": "Huize Peng",
+  "reviewed_student": "Garv Sharma",
+  "audited_commit": "c424184900b46c35d9e59e25937b2ce33152fe5d",
+  "python": "3.9.6 (default, Oct 17 2025, 17:15:53) \n[Clang 17.0.0 (clang-1700.4.4.1)]",
+  "platform": "macOS-15.8.3-arm64-arm-64bit",
+  "sizes": [
+    10000,
+    100000
+  ],
+  "versions": [
+    "A",
+    "B"
+  ],
+  "scenarios": [
+    "buildup",
+    "crowded",
+    "mixed",
+    "sweep",
+    "cancel_churn"
+  ],
+  "seed": 42,
+  "phase_limit_seconds": 3.0,
+  "elapsed_seconds": 108.792017292
+}
