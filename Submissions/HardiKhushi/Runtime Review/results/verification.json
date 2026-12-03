@@ -1,0 +1,9 @@
+{
+  "original_and_copied_files_unchanged": 47,
+  "small_stream_all_event_results_agree": true,
+  "small_stream_event_calls": 90000,
+  "completed_replay_final_states_agree": true,
+  "input_mutation_checks_passed": true,
+  "configurations": 180,
+  "completed_utc": "2026-12-03T15:55:24.226156+00:00"
+}

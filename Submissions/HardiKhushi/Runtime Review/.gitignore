@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.browser-profile/
+.browser-cache/
+.commit-worktree/
+results/browser_*.html
+results/browser_*.log

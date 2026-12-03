@@ -1,0 +1,37 @@
+{
+  "started_utc": "2026-12-03T15:35:06.603717+00:00",
+  "python": "3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "executable": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+  "os": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "cpu_count": 10,
+  "timer": "time.perf_counter",
+  "hash_seed": 0,
+  "sizes": [
+    10000,
+    100000
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "scenarios": [
+    "buildup",
+    "crowded",
+    "mixed",
+    "sweep",
+    "cancel_churn"
+  ],
+  "levels": 1000,
+  "measured_repeats": 5,
+  "full_stream_warmups": 1,
+  "timeout_per_trial_seconds": 10,
+  "gc_enabled": true,
+  "timed_region": "Bound process method called for each preloaded event; discard results.",
+  "excluded": "Process startup, imports, input generation/parsing, GC collection, empty-book construction, snapshots and validation.",
+  "execution": "One engine worker at a time; seeded shuffle of six engines within each workload.",
+  "ranking": "Revised engines; arithmetic mean of the five per-scenario medians at each size. Each scenario median pools five repeats for each of three seeds. Incomplete engines unranked.",
+  "benchmark_script_sha256": "10c5c4ba36a8bd806b853869a2fd5e68a6eec21364a8626d03e63dc27cfa2570",
+  "finished_utc": "2026-12-03T15:55:24.226428+00:00"
+}

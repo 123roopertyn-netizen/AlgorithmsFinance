@@ -1,0 +1,331 @@
+[
+  {
+    "student": "HardiKhushi",
+    "relative_path": "benchmark.py",
+    "original": "Submissions/HardiKhushi/Assignment1/benchmark.py",
+    "sha256": "18e0113794600ece6a8f50fcd76521f1793fbb996ec44209e46e9417d47b1e5a",
+    "copy_sha256": "18e0113794600ece6a8f50fcd76521f1793fbb996ec44209e46e9417d47b1e5a"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "dashboard.py",
+    "original": "Submissions/HardiKhushi/Assignment1/dashboard.py",
+    "sha256": "2fd7d92983a82597a5d43aeb5a8f699f6c11413e3f4b214315531b64a85ad60d",
+    "copy_sha256": "2fd7d92983a82597a5d43aeb5a8f699f6c11413e3f4b214315531b64a85ad60d"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "generate_orders.py",
+    "original": "Submissions/HardiKhushi/Assignment1/generate_orders.py",
+    "sha256": "ef7f31545addf576e6071cc20a5930f3e2ed93bfef96d4968150fad763d7fe7d",
+    "copy_sha256": "ef7f31545addf576e6071cc20a5930f3e2ed93bfef96d4968150fad763d7fe7d"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "orderbook/__init__.py",
+    "original": "Submissions/HardiKhushi/Assignment1/orderbook/__init__.py",
+    "sha256": "8d4242ad068f49401332feca8723821fccde7ae90125d5d3513e38b420859fd3",
+    "copy_sha256": "8d4242ad068f49401332feca8723821fccde7ae90125d5d3513e38b420859fd3"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "orderbook/baseline.py",
+    "original": "Submissions/HardiKhushi/Assignment1/orderbook/baseline.py",
+    "sha256": "e67acc882a9c1804b5cbe840d05f475ed976ee4a2e6924ad2bfcc997676009c9",
+    "copy_sha256": "e67acc882a9c1804b5cbe840d05f475ed976ee4a2e6924ad2bfcc997676009c9"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "orderbook/common.py",
+    "original": "Submissions/HardiKhushi/Assignment1/orderbook/common.py",
+    "sha256": "0bdec2d8315cc5f7f916b0a122e405edb62cb19c6a26dce82d023673fc568190",
+    "copy_sha256": "0bdec2d8315cc5f7f916b0a122e405edb62cb19c6a26dce82d023673fc568190"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "orderbook/io.py",
+    "original": "Submissions/HardiKhushi/Assignment1/orderbook/io.py",
+    "sha256": "3f3654b7a50b3466be8eddd8ce82e784333c86e1775413ed20bbf23600aeb7de",
+    "copy_sha256": "3f3654b7a50b3466be8eddd8ce82e784333c86e1775413ed20bbf23600aeb7de"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "orderbook/revised.py",
+    "original": "Submissions/HardiKhushi/Assignment1/orderbook/revised.py",
+    "sha256": "21b2005911b3c4a1130cd35fa78dce87ff56913f9c0491f73d99d806747631d9",
+    "copy_sha256": "21b2005911b3c4a1130cd35fa78dce87ff56913f9c0491f73d99d806747631d9"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "replay.py",
+    "original": "Submissions/HardiKhushi/Assignment1/replay.py",
+    "sha256": "4e6f7a245bfda078ca757491201182d24747093ccadee3eb1bbcfcfac30cfa5f",
+    "copy_sha256": "4e6f7a245bfda078ca757491201182d24747093ccadee3eb1bbcfcfac30cfa5f"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "tests/test_contract.py",
+    "original": "Submissions/HardiKhushi/Assignment1/tests/test_contract.py",
+    "sha256": "0192af636d1237e892ae686f0033e268b6ba48b527d168125e185588fe639114",
+    "copy_sha256": "0192af636d1237e892ae686f0033e268b6ba48b527d168125e185588fe639114"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "tests/test_generator.py",
+    "original": "Submissions/HardiKhushi/Assignment1/tests/test_generator.py",
+    "sha256": "e74b7af86c630dcd897765ef11c9adddc363cd7d4acf79fe44bbaf26474fe594",
+    "copy_sha256": "e74b7af86c630dcd897765ef11c9adddc363cd7d4acf79fe44bbaf26474fe594"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "tests/test_measurement.py",
+    "original": "Submissions/HardiKhushi/Assignment1/tests/test_measurement.py",
+    "sha256": "6a10266d6844d39605137352eaf0084346a5507277587a0bd94e4774ab8fd07b",
+    "copy_sha256": "6a10266d6844d39605137352eaf0084346a5507277587a0bd94e4774ab8fd07b"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "tests/test_revision_storage.py",
+    "original": "Submissions/HardiKhushi/Assignment1/tests/test_revision_storage.py",
+    "sha256": "5aadd44ddaeaeeac1b3236d94c807b79a36a1a055d42266b74d595630b5f6f04",
+    "copy_sha256": "5aadd44ddaeaeeac1b3236d94c807b79a36a1a055d42266b74d595630b5f6f04"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "verify_results.py",
+    "original": "Submissions/HardiKhushi/Assignment1/verify_results.py",
+    "sha256": "7fecd9e55e360df3c71276a26f0afa5703084e44e99d750138fca06f0fb2c73e",
+    "copy_sha256": "7fecd9e55e360df3c71276a26f0afa5703084e44e99d750138fca06f0fb2c73e"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "data/worked_example.jsonl",
+    "original": "Submissions/HardiKhushi/Assignment1/data/worked_example.jsonl",
+    "sha256": "831015ac71d56ada0898b0bf8f59f125900b4dc32134d6ef37bd3cec304798ec",
+    "copy_sha256": "831015ac71d56ada0898b0bf8f59f125900b4dc32134d6ef37bd3cec304798ec"
+  },
+  {
+    "student": "HardiKhushi",
+    "relative_path": "data/worked_expected.json",
+    "original": "Submissions/HardiKhushi/Assignment1/data/worked_expected.json",
+    "sha256": "c715f52724df6bbfcedcad0e203ddb5a7752d38c809f4cf12b513ba809554d2c",
+    "copy_sha256": "c715f52724df6bbfcedcad0e203ddb5a7752d38c809f4cf12b513ba809554d2c"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "benchmark.py",
+    "original": "Submissions/LiuHaina/Assignment1/benchmark.py",
+    "sha256": "50815aaa20ba0db70b3edd057db4a5ecc80b7fd124e972dc3275ffefaf86ebcc",
+    "copy_sha256": "50815aaa20ba0db70b3edd057db4a5ecc80b7fd124e972dc3275ffefaf86ebcc"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "benchmark_worker.py",
+    "original": "Submissions/LiuHaina/Assignment1/benchmark_worker.py",
+    "sha256": "c54b36f2a50603354c06d082385080798e379bf8ec66857aaec281b664d74964",
+    "copy_sha256": "c54b36f2a50603354c06d082385080798e379bf8ec66857aaec281b664d74964"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "generate_orders.py",
+    "original": "Submissions/LiuHaina/Assignment1/generate_orders.py",
+    "sha256": "ef7f31545addf576e6071cc20a5930f3e2ed93bfef96d4968150fad763d7fe7d",
+    "copy_sha256": "ef7f31545addf576e6071cc20a5930f3e2ed93bfef96d4968150fad763d7fe7d"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "lob/__init__.py",
+    "original": "Submissions/LiuHaina/Assignment1/lob/__init__.py",
+    "sha256": "73aee100f4d52afaa6639e4b35c3fcf8db05f613aac79f991cb32e13e4521b8b",
+    "copy_sha256": "73aee100f4d52afaa6639e4b35c3fcf8db05f613aac79f991cb32e13e4521b8b"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "lob/contract.py",
+    "original": "Submissions/LiuHaina/Assignment1/lob/contract.py",
+    "sha256": "7701e4d15b434d3d514ca4361dfb97faae53273f931b97d67e1e1b9950e8f144",
+    "copy_sha256": "7701e4d15b434d3d514ca4361dfb97faae53273f931b97d67e1e1b9950e8f144"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "lob/replay.py",
+    "original": "Submissions/LiuHaina/Assignment1/lob/replay.py",
+    "sha256": "f190c1d7c52c0acc39cd73f733a46bd79798d1a28db2bf5c7c38a3bdfd096f8a",
+    "copy_sha256": "f190c1d7c52c0acc39cd73f733a46bd79798d1a28db2bf5c7c38a3bdfd096f8a"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "lob/version_a.py",
+    "original": "Submissions/LiuHaina/Assignment1/lob/version_a.py",
+    "sha256": "a025f08f485d596dedb61e7521b77e3397a88872000e58c95c087412b4751bc5",
+    "copy_sha256": "a025f08f485d596dedb61e7521b77e3397a88872000e58c95c087412b4751bc5"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "lob/version_b.py",
+    "original": "Submissions/LiuHaina/Assignment1/lob/version_b.py",
+    "sha256": "43f8433e19037690838950e35ed021718c2c03f2fa00ad29159bca0ef12f27d2",
+    "copy_sha256": "43f8433e19037690838950e35ed021718c2c03f2fa00ad29159bca0ef12f27d2"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "tests/__init__.py",
+    "original": "Submissions/LiuHaina/Assignment1/tests/__init__.py",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "copy_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "tests/test_benchmark.py",
+    "original": "Submissions/LiuHaina/Assignment1/tests/test_benchmark.py",
+    "sha256": "a4cf5380260c582a48dc4b6fb5f7247148123c77400bf4dfad81cfaace77cdd5",
+    "copy_sha256": "a4cf5380260c582a48dc4b6fb5f7247148123c77400bf4dfad81cfaace77cdd5"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "tests/test_orderbook.py",
+    "original": "Submissions/LiuHaina/Assignment1/tests/test_orderbook.py",
+    "sha256": "ccc49b7c25688eb6480af5db0a93de4fe04c55127817a4176a5ab8904cddd696",
+    "copy_sha256": "ccc49b7c25688eb6480af5db0a93de4fe04c55127817a4176a5ab8904cddd696"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "tests/test_version_a_validation.py",
+    "original": "Submissions/LiuHaina/Assignment1/tests/test_version_a_validation.py",
+    "sha256": "b9fb14cdd72c3f558105cf9ad7bb3afdfb9694ae9c33500528f478402a0737fb",
+    "copy_sha256": "b9fb14cdd72c3f558105cf9ad7bb3afdfb9694ae9c33500528f478402a0737fb"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "tests/test_version_b.py",
+    "original": "Submissions/LiuHaina/Assignment1/tests/test_version_b.py",
+    "sha256": "96b6814bc000b786f8d56085051a6b2dfce3c5ee2316a8fecb69ee8185e1b194",
+    "copy_sha256": "96b6814bc000b786f8d56085051a6b2dfce3c5ee2316a8fecb69ee8185e1b194"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "verify_versions.py",
+    "original": "Submissions/LiuHaina/Assignment1/verify_versions.py",
+    "sha256": "5b5541c9f6d1ac81c054831e1cceabb1135b91730ff6b3b4d6b7ea150f37a54d",
+    "copy_sha256": "5b5541c9f6d1ac81c054831e1cceabb1135b91730ff6b3b4d6b7ea150f37a54d"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "data/worked_example.jsonl",
+    "original": "Submissions/LiuHaina/Assignment1/data/worked_example.jsonl",
+    "sha256": "831015ac71d56ada0898b0bf8f59f125900b4dc32134d6ef37bd3cec304798ec",
+    "copy_sha256": "831015ac71d56ada0898b0bf8f59f125900b4dc32134d6ef37bd3cec304798ec"
+  },
+  {
+    "student": "LiuHaina",
+    "relative_path": "data/worked_expected.json",
+    "original": "Submissions/LiuHaina/Assignment1/data/worked_expected.json",
+    "sha256": "c715f52724df6bbfcedcad0e203ddb5a7752d38c809f4cf12b513ba809554d2c",
+    "copy_sha256": "c715f52724df6bbfcedcad0e203ddb5a7752d38c809f4cf12b513ba809554d2c"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "generate_orders.py",
+    "original": "Submissions/WelscherYannick/Assignment1/generate_orders.py",
+    "sha256": "ef7f31545addf576e6071cc20a5930f3e2ed93bfef96d4968150fad763d7fe7d",
+    "copy_sha256": "ef7f31545addf576e6071cc20a5930f3e2ed93bfef96d4968150fad763d7fe7d"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "lob/__init__.py",
+    "original": "Submissions/WelscherYannick/Assignment1/lob/__init__.py",
+    "sha256": "57be969c014b78ac3294c5c9ce8066af9486f4daa32ad01f543c069ec853e01f",
+    "copy_sha256": "57be969c014b78ac3294c5c9ce8066af9486f4daa32ad01f543c069ec853e01f"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "lob/book_a.py",
+    "original": "Submissions/WelscherYannick/Assignment1/lob/book_a.py",
+    "sha256": "e041aeee2900aa05c57229b4bb57c08c56112367dd378ab774069e25a840aabc",
+    "copy_sha256": "e041aeee2900aa05c57229b4bb57c08c56112367dd378ab774069e25a840aabc"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "lob/book_b.py",
+    "original": "Submissions/WelscherYannick/Assignment1/lob/book_b.py",
+    "sha256": "b3826673b79445146719d63b892c893ef99e6fef9a8efd5a563071eec284b50b",
+    "copy_sha256": "b3826673b79445146719d63b892c893ef99e6fef9a8efd5a563071eec284b50b"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "lob/common.py",
+    "original": "Submissions/WelscherYannick/Assignment1/lob/common.py",
+    "sha256": "9efc130fa849c93525c359faf482c354b269838dd8ad6d17dfd2fbdd777120e2",
+    "copy_sha256": "9efc130fa849c93525c359faf482c354b269838dd8ad6d17dfd2fbdd777120e2"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "replay.py",
+    "original": "Submissions/WelscherYannick/Assignment1/replay.py",
+    "sha256": "e91229d1c76905cdcebb79b0c0686ac28ed378b13e85125b089d657d20692dd1",
+    "copy_sha256": "e91229d1c76905cdcebb79b0c0686ac28ed378b13e85125b089d657d20692dd1"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "tests/__init__.py",
+    "original": "Submissions/WelscherYannick/Assignment1/tests/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "tests/oracle.py",
+    "original": "Submissions/WelscherYannick/Assignment1/tests/oracle.py",
+    "sha256": "92a30b4c3ed14cb388e70f6a91812a2122a6b5e71384238a73f9425b8a50ebb2",
+    "copy_sha256": "92a30b4c3ed14cb388e70f6a91812a2122a6b5e71384238a73f9425b8a50ebb2"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "tests/streams.py",
+    "original": "Submissions/WelscherYannick/Assignment1/tests/streams.py",
+    "sha256": "971a5fc1367893382ce1c84acf3d33e9fb499afc66d476350fd1fd57005013b7",
+    "copy_sha256": "971a5fc1367893382ce1c84acf3d33e9fb499afc66d476350fd1fd57005013b7"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "tests/test_added_checks.py",
+    "original": "Submissions/WelscherYannick/Assignment1/tests/test_added_checks.py",
+    "sha256": "16e079e146fc00c7225061b4b09f01de1f5fcb9d4933da5a8576546e3441df40",
+    "copy_sha256": "16e079e146fc00c7225061b4b09f01de1f5fcb9d4933da5a8576546e3441df40"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "tests/test_equivalence.py",
+    "original": "Submissions/WelscherYannick/Assignment1/tests/test_equivalence.py",
+    "sha256": "7e6e00a26518e673a67981d61ef5c37002a342f6b4079aef37c602e4b202a8ea",
+    "copy_sha256": "7e6e00a26518e673a67981d61ef5c37002a342f6b4079aef37c602e4b202a8ea"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "tests/test_spec.py",
+    "original": "Submissions/WelscherYannick/Assignment1/tests/test_spec.py",
+    "sha256": "d42d3f37c3d37bb92a5a1219c161ec04c8bb062f036a853bdc7ff56d97692c1f",
+    "copy_sha256": "d42d3f37c3d37bb92a5a1219c161ec04c8bb062f036a853bdc7ff56d97692c1f"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "tests/test_version_c.py",
+    "original": "Submissions/WelscherYannick/Assignment1/tests/test_version_c.py",
+    "sha256": "cba37946fb3143bb0be3188e8196ff865a3e89eaf499322438b4192e0c4b8018",
+    "copy_sha256": "cba37946fb3143bb0be3188e8196ff865a3e89eaf499322438b4192e0c4b8018"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "data/worked_example.jsonl",
+    "original": "Submissions/WelscherYannick/Assignment1/data/worked_example.jsonl",
+    "sha256": "831015ac71d56ada0898b0bf8f59f125900b4dc32134d6ef37bd3cec304798ec",
+    "copy_sha256": "831015ac71d56ada0898b0bf8f59f125900b4dc32134d6ef37bd3cec304798ec"
+  },
+  {
+    "student": "WelscherYannick",
+    "relative_path": "data/worked_expected.json",
+    "original": "Submissions/WelscherYannick/Assignment1/data/worked_expected.json",
+    "sha256": "c715f52724df6bbfcedcad0e203ddb5a7752d38c809f4cf12b513ba809554d2c",
+    "copy_sha256": "c715f52724df6bbfcedcad0e203ddb5a7752d38c809f4cf12b513ba809554d2c"
+  }
+]

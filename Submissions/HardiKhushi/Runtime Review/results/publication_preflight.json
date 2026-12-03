@@ -1,0 +1,12 @@
+{
+  "original_head": "c7bee5d50e64702f2a470dd1edd7743f99dc69d6",
+  "original_branch": "assignment1/hardi-khushi",
+  "index_sha256": "38b6ea7c87e02218935f09f86d828a50c61021e40c9f8dd0b4c13dbc934b41f3",
+  "index_entries": 9029,
+  "merge_head_contents": "0325907cb0a6cc3cd1f292fca095b52d9343ac97\n",
+  "original_review_commit": "3f76d80a881197c32a87fc4c094e9a6ecc4f1141",
+  "publication_base": "9fc7c6c455730a5998d99855647691a9dbf3efca",
+  "publication_branch": "runtime-review/hardi-khushi-2026-12-03-pr",
+  "base_repository": "cogeorg/AlgorithmsFinance",
+  "head_repository": "khushihardi/AlgorithmsFinance"
+}
