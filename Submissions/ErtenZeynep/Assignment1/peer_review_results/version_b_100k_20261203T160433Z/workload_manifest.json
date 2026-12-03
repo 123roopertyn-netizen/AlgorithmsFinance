@@ -1,0 +1,46 @@
+{
+  "generator_path": "Submissions/ErtenZeynep/Assignment1/02_data/supplied/generate_orders.py",
+  "generator_sha256": "ef7f31545addf576e6071cc20a5930f3e2ed93bfef96d4968150fad763d7fe7d",
+  "workloads": [
+    {
+      "event_count": 100000,
+      "levels": 1000,
+      "path": "Submissions/ErtenZeynep/Assignment1/peer_review_data/version_a_100k_seed42/buildup_100000_seed42.jsonl.gz",
+      "scenario": "buildup",
+      "seed": 42,
+      "sha256": "ba943204ac03cdf580f5ef32687119cd7531468216343fbb94c476180a1142fa"
+    },
+    {
+      "event_count": 100000,
+      "levels": 1000,
+      "path": "Submissions/ErtenZeynep/Assignment1/peer_review_data/version_a_100k_seed42/cancel_churn_100000_seed42.jsonl.gz",
+      "scenario": "cancel_churn",
+      "seed": 42,
+      "sha256": "5b805477bb4d2dae335d5cb8f024e9f4227526e17614b036ff7a44d10ee9650b"
+    },
+    {
+      "event_count": 100000,
+      "levels": 1000,
+      "path": "Submissions/ErtenZeynep/Assignment1/peer_review_data/version_a_100k_seed42/crowded_100000_seed42.jsonl.gz",
+      "scenario": "crowded",
+      "seed": 42,
+      "sha256": "b85cdba7d06adf8aa55ecce737c5d99ff62cb9416cea97ae5c7f6767af2e058d"
+    },
+    {
+      "event_count": 100000,
+      "levels": 1000,
+      "path": "Submissions/ErtenZeynep/Assignment1/peer_review_data/version_a_100k_seed42/mixed_100000_seed42.jsonl.gz",
+      "scenario": "mixed",
+      "seed": 42,
+      "sha256": "885ccee40e0feb281ce8eec48caf7a571efa49331a032c6244c6b93f9b265a99"
+    },
+    {
+      "event_count": 100000,
+      "levels": 1000,
+      "path": "Submissions/ErtenZeynep/Assignment1/peer_review_data/version_a_100k_seed42/sweep_100000_seed42.jsonl.gz",
+      "scenario": "sweep",
+      "seed": 42,
+      "sha256": "ae1617715a5380247c7b3c7a9f622a08f5f8d197b9fcaecebd230ab5b6ffacb9"
+    }
+  ]
+}

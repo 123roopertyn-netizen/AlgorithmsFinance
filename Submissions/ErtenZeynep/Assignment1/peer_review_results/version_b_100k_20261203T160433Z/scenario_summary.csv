@@ -1,0 +1,16 @@
+submission,version,event_count,scenario,status,completed_repeats,timeout_repeats,skipped_repeats,median_seconds
+ErtenZeynep,B,100000,buildup,complete,5,0,0,0.6866373000084423
+ErtenZeynep,B,100000,cancel_churn,complete,5,0,0,0.2988290000066627
+ErtenZeynep,B,100000,crowded,complete,5,0,0,0.4771926999965217
+ErtenZeynep,B,100000,mixed,complete,5,0,0,0.4159891000017524
+ErtenZeynep,B,100000,sweep,complete,5,0,0,0.6573092000035103
+SinghJoga,B,100000,buildup,complete,5,0,0,0.6310833999887109
+SinghJoga,B,100000,cancel_churn,complete,5,0,0,0.2909581999992952
+SinghJoga,B,100000,crowded,complete,5,0,0,0.4979770999925677
+SinghJoga,B,100000,mixed,complete,5,0,0,0.4287408000091091
+SinghJoga,B,100000,sweep,complete,5,0,0,0.6156041000213008
+LaviBen,B,100000,buildup,complete,5,0,0,0.47425010000006296
+LaviBen,B,100000,cancel_churn,complete,5,0,0,0.2361170999938622
+LaviBen,B,100000,crowded,complete,5,0,0,0.46298599999863654
+LaviBen,B,100000,mixed,complete,5,0,0,0.34760259999893606
+LaviBen,B,100000,sweep,complete,5,0,0,0.49713199998950586

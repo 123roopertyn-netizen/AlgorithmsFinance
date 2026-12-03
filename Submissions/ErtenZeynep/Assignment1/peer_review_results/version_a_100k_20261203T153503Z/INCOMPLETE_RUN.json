@@ -1,0 +1,13 @@
+{
+  "status": "incomplete_stopped_before_restart",
+  "planned_rows": 75,
+  "recorded_rows": 10,
+  "valid_completed_rows": 3,
+  "valid_timeout_rows": 7,
+  "missing_rows": 65,
+  "engine_timeout_seconds": 120.0,
+  "stop_reason": "The first harness used a thread watchdog that did not terminate the SinghJoga mixed worker on Windows. The controller stopped at its separate 150-second safety limit. The harness was corrected, but the user requested moving directly to Version B instead of restarting Version A 100k.",
+  "reporting_rule": "Use the ten saved raw rows only as partial observations. Do not calculate five-repeat medians, suite totals, or peer speed ratios from this run.",
+  "excluded_attempt": "SinghJoga mixed repetition 1 produced no protocol-valid row and is excluded.",
+  "raw_evidence": "raw_results.jsonl"
+}

@@ -1,0 +1,27 @@
+{
+  "logical_cpu_count": 12,
+  "machine": "AMD64",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 26 Model 104 Stepping 0, AuthenticAMD",
+  "protocol": {
+    "event_count": 10000,
+    "fresh_book_per_measurement": true,
+    "fresh_process_per_measurement": true,
+    "input_read_and_parse_excluded": true,
+    "repeats": 5,
+    "round_robin_submission_order": true,
+    "scenarios": [
+      "buildup",
+      "cancel_churn",
+      "crowded",
+      "mixed",
+      "sweep"
+    ],
+    "seed": 42,
+    "version": "peer-review-version-a-10k-v1",
+    "warmup_events": 1000
+  },
+  "python_implementation": "CPython",
+  "python_version": "3.14.5",
+  "recorded_at_utc": "2026-12-03T15:30:07.835849+00:00"
+}
