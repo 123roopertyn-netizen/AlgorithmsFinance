@@ -1,0 +1,269 @@
+PEER REVIEW AND BASELINE RESULTS
+================================
+
+Reviewer: Huize Peng
+Date: 3 December 2026
+
+Reviewed submissions:
+1. Garv Sharma
+2. Tolgahan Yildirim
+
+Reviewer baseline:
+3. Huize Peng
+
+Required experiment:
+- Version A and Version B
+- 10,000 and 100,000 events
+
+All submissions were evaluated from fixed commits. Peer code was run from
+isolated worktrees and was not modified.
+
+IMPORTANT COMPARABILITY NOTE
+----------------------------
+
+All measurements were made on the same review machine, but each submission has
+its own event generator, benchmark implementation and stopping policy.
+Therefore, the results reproduce each submission's scaling behaviour, but raw
+times should not be treated as an exact head-to-head speed ranking.
+
+The most reliable common comparison is whether each version completed 10,000
+and 100,000 events and how performance changed when the workload caused the
+active order book to grow.
+
+
+1. HUIZE PENG: REVIEWER BASELINE
+=================================
+
+Submitted commit:
+c23d8286ba75d1cc0b64d65b686b480049753884
+
+Configuration:
+- Event counts: 10,000 and 100,000
+- Versions: A and B
+- Seed: 42
+- Repetitions: 5
+- Replay time limit: 3 seconds
+- Workloads: buildup, cancel_churn, crowded, mixed and sweep
+
+Median replay results:
+
+Events   Workload       Version A                     Version B
+------   -------------  ----------------------------  -----------
+10,000   buildup        stopped at 6,000 events       0.0406 s
+10,000   cancel_churn   0.0251 s                      0.0286 s
+10,000   crowded        stopped at 6,000 events       0.0361 s
+10,000   mixed          1.1417 s                      0.0367 s
+10,000   sweep          stopped at 6,000 events       0.0413 s
+
+100,000  buildup        stopped at 6,000 events       0.4557 s
+100,000  cancel_churn   0.2515 s                      0.2866 s
+100,000  crowded        stopped at 6,000 events       0.4194 s
+100,000  mixed          stopped at 17,000 events      0.3669 s
+100,000  sweep          stopped at 6,000 events       0.4655 s
+
+Interpretation:
+
+Version A stores orders in unsorted lists and scans the active book to locate
+eligible makers. It performs well when the active book remains small, as in
+cancel_churn, but its performance deteriorates as the book grows.
+
+Version B uses indexed orders, sorted price levels and FIFO queues. It completed
+every 10,000-event and 100,000-event workload.
+
+Evidence:
+baseline/evidence/required_run/results.csv
+baseline/evidence/required_run/environment.json
+
+
+2. GARV SHARMA
+===============
+
+Reviewed commit:
+c424184900b46c35d9e59e25937b2ce33152fe5d
+
+Correctness:
+
+The complete test suite produced:
+
+Ran 20 tests in 0.725s
+OK
+
+Version A and Version B also produced the same fills and final order-book state
+for the supplied worked example.
+
+Configuration:
+- Event counts: 10,000 and 100,000
+- Versions: A and B
+- Seed: 42
+- Repetitions: 5
+- Replay time limit: 3 seconds
+- Workloads: buildup, cancel_churn, crowded, mixed and sweep
+
+Median replay results:
+
+Events   Workload       Version A                     Version B
+------   -------------  ----------------------------  -----------
+10,000   buildup        0.0284 s                      0.0356 s
+10,000   cancel_churn   0.0270 s                      0.0326 s
+10,000   crowded        0.0284 s                      0.0341 s
+10,000   mixed          0.2600 s                      0.0373 s
+10,000   sweep          1.4911 s                      0.0432 s
+
+100,000  buildup        0.2865 s                      0.3887 s
+100,000  cancel_churn   0.2691 s                      0.3388 s
+100,000  crowded        0.2887 s                      0.3522 s
+100,000  mixed          stopped; max 33,536 events    0.4016 s
+100,000  sweep          stopped; max 80,128 events    0.4459 s
+
+Code and performance assessment:
+
+Garv's Version A is not a completely naive list baseline. It maintains an
+active-order dictionary, occupied-price counts and cached best prices. Passive
+non-crossing additions are therefore inexpensive. This explains why Version A
+is faster than Version B on buildup, crowded and cancel_churn.
+
+Version A still scans order lists and performs shifting removals during
+matching. These costs appear in mixed and sweep, where the 100,000-event runs
+reached the time limit.
+
+Version B uses price heaps, FIFO OrderedDict queues and direct order-ID lookup.
+It completed every 100,000-event workload.
+
+Strengths:
+- Clear matching contract
+- Correct price priority and FIFO behaviour in tested cases
+- Atomic rejection of invalid events
+- Quantity-conservation and invariant tests
+- Bounded cleanup of stale heap entries
+- Honest retention of stopped benchmark runs
+- Good explanation of why Version B is not faster on every workload
+
+Recommendation:
+
+The generated differential tests compare Version A and Version B, but both
+versions share some validation and matching logic. More independently specified
+expected results would further reduce the risk of a shared defect affecting
+both implementations.
+
+No correctness defect was observed during this review.
+
+Evidence:
+GarvSharma/evidence/tests.txt
+GarvSharma/evidence/replay_A.txt
+GarvSharma/evidence/replay_B.txt
+GarvSharma/evidence/required_run/summary.csv
+GarvSharma/evidence/required_run/results/raw.jsonl
+GarvSharma/evidence/required_run/review_metadata.json
+
+
+3. TOLGAHAN YILDIRIM
+=====================
+
+Reviewed commit:
+bb9a5ef3f247135ec848526ae45a50b2710d4905
+
+Correctness:
+
+The submission documents Python 3.10 or later. Using Python 3.12, the complete
+test suite produced:
+
+Ran 107 tests in 37.278s
+OK
+
+Version A and Version B also produced the same fills and final order-book state
+for the supplied example replay.
+
+Running the tests with Python 3.9 produced compatibility errors because
+Path.write_text(newline=...) is not supported by that Python version. This is
+an environment compatibility issue, not a correctness defect, because the
+submission documents its newer Python requirement.
+
+Configuration:
+- Event counts: 10,000 and 100,000
+- Versions: A and B
+- Seed: 42
+- Repetitions: 5
+- Replay time limit used by the submission: 60 seconds
+- Workloads: buildup, cancel_churn, crowded, mass_cancel, mixed and sweep
+
+Median replay results:
+
+Events   Workload       Version A                     Version B
+------   -------------  ----------------------------  -----------
+10,000   buildup        0.5075 s                      0.0081 s
+10,000   cancel_churn   0.0052 s                      0.0070 s
+10,000   crowded        0.6132 s                      0.0075 s
+10,000   mass_cancel    0.1783 s                      0.0076 s
+10,000   mixed          0.0756 s                      0.0092 s
+10,000   sweep          0.6046 s                      0.0098 s
+
+100,000  buildup        54.5772 s                     0.1420 s
+100,000  cancel_churn   0.0536 s                      0.0703 s
+100,000  crowded        stopped after 97,000 events   0.1424 s
+100,000  mass_cancel    17.3579 s                     0.1120 s
+100,000  mixed          7.3138 s                      0.0996 s
+100,000  sweep          stopped after 89,000 events   0.1176 s
+
+Fixed-book results:
+
+Initial book   Sell size   Version A       Version B
+-------------  ----------  --------------  ---------
+10,000         10%         0.2399 s        0.0003 s
+10,000         100%        1.3179 s        0.0031 s
+10,000         200%        1.3104 s        0.0030 s
+100,000        10%         stopped         0.0058 s
+100,000        100%        stopped         0.0419 s
+100,000        200%        stopped         0.0433 s
+
+Code and performance assessment:
+
+Version A uses structures that require linear scanning to locate the best
+eligible maker. It is competitive on cancel_churn, where the active book
+remains small, but becomes much slower when the order book grows.
+
+Version B uses indexed price levels and FIFO queues. It completed every replay
+and fixed-book configuration, including all 100,000-event tests.
+
+Strengths:
+- Comprehensive automated test suite
+- Correct price priority and FIFO behaviour in tested cases
+- Detailed benchmark output
+- Separate input generation and measured replay
+- Clear Python-version documentation
+- Strong and consistent scaling improvement in Version B
+
+Recommendations:
+- Print periodic progress or use a shorter parent-process watchdog so that a
+  slow Version A run can be distinguished from a stalled process.
+- Explicitly include Python 3.10 or later in the main test command.
+
+No correctness defect was observed when the documented Python version was used.
+
+Evidence:
+TolgahanYildirim/evidence/tests_python3.12.txt
+TolgahanYildirim/evidence/replay_A.txt
+TolgahanYildirim/evidence/replay_B.txt
+TolgahanYildirim/evidence/required_run/results/summary.csv
+TolgahanYildirim/evidence/required_run/results/raw_repeats.csv
+TolgahanYildirim/evidence/required_run/results/measurements.json
+TolgahanYildirim/evidence/required_run/review_metadata.json
+
+
+OVERALL CONCLUSION
+==================
+
+All three Version B implementations completed the required 10,000-event and
+100,000-event workloads in their respective benchmark harnesses.
+
+The Version A implementations were competitive when the active order book
+remained small. Their performance deteriorated on workloads that accumulated
+many active orders or required extensive matching.
+
+Garv Sharma's Version A performed especially well on passive workloads because
+it caches the best prices and maintains an active-order lookup. Tolgahan
+Yildirim's and Huize Peng's measurements more clearly exposed the scaling cost
+of list-based scanning.
+
+The peer test suites passed on their documented Python versions, and the
+reviewed A/B implementations agreed on the supplied worked examples. No
+correctness defect was found during the review.
