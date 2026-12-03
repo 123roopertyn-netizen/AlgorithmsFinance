@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "calibrated_to_exchange_data": false,
+  "scenario": "cancel_churn",
+  "events": 100000,
+  "seed": 42,
+  "levels": 1000,
+  "python": "3.14.5",
+  "generator": "random.Random",
+  "price_tick_usd": "0.01",
+  "quantity_unit_btc": "0.00000001",
+  "compressed_bytes": 1097696,
+  "sha256": "5b805477bb4d2dae335d5cb8f024e9f4227526e17614b036ff7a44d10ee9650b"
+}

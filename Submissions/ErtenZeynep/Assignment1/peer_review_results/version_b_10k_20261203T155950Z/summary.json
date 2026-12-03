@@ -1,0 +1,195 @@
+{
+  "comparisons": [
+    {
+      "erten_sum_of_medians_seconds": 0.324884400004521,
+      "event_count_per_scenario": 10000,
+      "peer": "SinghJoga",
+      "peer_over_erten_runtime_ratio": 0.981748892895716,
+      "peer_sum_of_medians_seconds": 0.31895490002352744,
+      "version": "B"
+    },
+    {
+      "erten_sum_of_medians_seconds": 0.324884400004521,
+      "event_count_per_scenario": 10000,
+      "peer": "LaviBen",
+      "peer_over_erten_runtime_ratio": 0.7897584494193095,
+      "peer_sum_of_medians_seconds": 0.2565801999880932,
+      "version": "B"
+    }
+  ],
+  "scenario_summary": [
+    {
+      "event_count": 10000,
+      "max_seconds": 0.10624560000724159,
+      "median_seconds": 0.09189619999960996,
+      "min_seconds": 0.07068480001180433,
+      "repeats": 5,
+      "scenario": "buildup",
+      "submission": "ErtenZeynep",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.07390320001286454,
+      "median_seconds": 0.03923310001846403,
+      "min_seconds": 0.032237300009001046,
+      "repeats": 5,
+      "scenario": "cancel_churn",
+      "submission": "ErtenZeynep",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.0647054000000935,
+      "median_seconds": 0.049243499990552664,
+      "min_seconds": 0.04415380000136793,
+      "repeats": 5,
+      "scenario": "crowded",
+      "submission": "ErtenZeynep",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.08395739999832585,
+      "median_seconds": 0.0677750000031665,
+      "min_seconds": 0.03949539997847751,
+      "repeats": 5,
+      "scenario": "mixed",
+      "submission": "ErtenZeynep",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.10692659998312593,
+      "median_seconds": 0.07673659999272786,
+      "min_seconds": 0.060256299999309704,
+      "repeats": 5,
+      "scenario": "sweep",
+      "submission": "ErtenZeynep",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.10204480000538751,
+      "median_seconds": 0.0830017999978736,
+      "min_seconds": 0.053922299994155765,
+      "repeats": 5,
+      "scenario": "buildup",
+      "submission": "SinghJoga",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.060988100012764335,
+      "median_seconds": 0.046152700000675395,
+      "min_seconds": 0.03336729999864474,
+      "repeats": 5,
+      "scenario": "cancel_churn",
+      "submission": "SinghJoga",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.06419209999148734,
+      "median_seconds": 0.053483700001379475,
+      "min_seconds": 0.031810799991944805,
+      "repeats": 5,
+      "scenario": "crowded",
+      "submission": "SinghJoga",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.06836209999164566,
+      "median_seconds": 0.05034500002511777,
+      "min_seconds": 0.03894939998281188,
+      "repeats": 5,
+      "scenario": "mixed",
+      "submission": "SinghJoga",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.14620749998721294,
+      "median_seconds": 0.0859716999984812,
+      "min_seconds": 0.050013499974738806,
+      "repeats": 5,
+      "scenario": "sweep",
+      "submission": "SinghJoga",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.09974179998971522,
+      "median_seconds": 0.07808199999271892,
+      "min_seconds": 0.04053839997504838,
+      "repeats": 5,
+      "scenario": "buildup",
+      "submission": "LaviBen",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.04646459998912178,
+      "median_seconds": 0.028121299983467907,
+      "min_seconds": 0.025554199994076043,
+      "repeats": 5,
+      "scenario": "cancel_churn",
+      "submission": "LaviBen",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.12055160000454634,
+      "median_seconds": 0.039215800003148615,
+      "min_seconds": 0.029996199999004602,
+      "repeats": 5,
+      "scenario": "crowded",
+      "submission": "LaviBen",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.06541430001379922,
+      "median_seconds": 0.041679900023154914,
+      "min_seconds": 0.028176099993288517,
+      "repeats": 5,
+      "scenario": "mixed",
+      "submission": "LaviBen",
+      "version": "B"
+    },
+    {
+      "event_count": 10000,
+      "max_seconds": 0.07794119999743998,
+      "median_seconds": 0.06948119998560287,
+      "min_seconds": 0.05649800001992844,
+      "repeats": 5,
+      "scenario": "sweep",
+      "submission": "LaviBen",
+      "version": "B"
+    }
+  ],
+  "submission_summary": [
+    {
+      "event_count_per_scenario": 10000,
+      "scenario_count": 5,
+      "submission": "ErtenZeynep",
+      "sum_of_scenario_medians_seconds": 0.324884400004521,
+      "version": "B"
+    },
+    {
+      "event_count_per_scenario": 10000,
+      "scenario_count": 5,
+      "submission": "SinghJoga",
+      "sum_of_scenario_medians_seconds": 0.31895490002352744,
+      "version": "B"
+    },
+    {
+      "event_count_per_scenario": 10000,
+      "scenario_count": 5,
+      "submission": "LaviBen",
+      "sum_of_scenario_medians_seconds": 0.2565801999880932,
+      "version": "B"
+    }
+  ]
+}
