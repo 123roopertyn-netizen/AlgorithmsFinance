@@ -1,0 +1,52 @@
+﻿Algorithms in Finance | Assignment 1 Peer Runtime Review
+Reviewer: Joga Singh
+Submissions reviewed: Ben Lavi and Jiaxin Huang
+
+Benchmark setup
+
+I ran each student's baseline (A) and revision (B) on the same two
+course mixed-workload inputs: 10,000 and 100,000 events, seed 42, with
+1,000 configured price levels. I used the supplied 10,000-event input
+and generated the 100,000-event input with the course generator. The
+first 10,000 events of the larger input matched the supplied stream.
+
+I benchmarked course repository commit 0325907cb0a6cc3cd1f292fca095b52d9343ac97
+on Windows with Python 3.14.7. Each case had one warm-up and five timed
+replays. Each replay started with a fresh order book. I used
+time.perf_counter() to time event processing, including fill construction.
+Input generation, loading, copying, book construction, and final inspection
+were outside the timer. Throughput is event count divided by median replay
+time. Speedup is the median A time divided by the median B time.
+
+Correctness checks
+
+All four versions matched the course worked example's ordered fills and
+remaining orders. The full replays also ended with the same active-order
+counts across all versions: 1,587 at 10,000 events and 15,113 at 100,000
+events. The benchmark did not verify every event result on the larger streams.
+
+Results
+
+Student          Events   A median (s)  B median (s)  A events/s  B events/s  A/B speedup
+Ben Lavi         10,000       1.227185      0.057998       8,149     172,419       21.2x
+Ben Lavi        100,000     171.165071      0.501027         584     199,590      341.6x
+Jiaxin Huang     10,000       1.793146      0.051882       5,577     192,745       34.6x
+Jiaxin Huang    100,000     254.230191      0.467000         393     214,133      544.4x
+
+When input size increased from 10,000 to 100,000 events, Ben Lavi's
+runtime grew by 139.5x for A and 8.6x for B. Jiaxin Huang's runtime grew
+by 141.8x for A and 9.0x for B. Both revisions scaled better than their
+baselines on this mixed workload. The medians include all five repeats,
+including Jiaxin Huang's slower fifth B replay at 100,000 events.
+
+Raw engine replay timings (seconds, in repeat order)
+
+Student         Ver.    Events        Run 1       Run 2       Run 3       Run 4       Run 5
+Ben Lavi         A      10,000     1.063722    1.028529    1.227185    1.312117    1.509865
+Ben Lavi         B      10,000     0.046789    0.053750    0.057998    0.067473    0.064172
+Ben Lavi         A     100,000   138.339946  181.731699  171.165071  187.955513  166.042770
+Ben Lavi         B     100,000     0.466419    0.465678    0.526907    0.573453    0.501027
+Jiaxin Huang     A      10,000     1.553548    1.497629    1.793146    1.795686    2.145158
+Jiaxin Huang     B      10,000     0.052300    0.047043    0.051882    0.080064    0.045323
+Jiaxin Huang     A     100,000   213.209731  246.730554  274.290482  254.230191  259.329528
+Jiaxin Huang     B     100,000     0.432016    0.416825    0.536360    0.467000    1.111265
