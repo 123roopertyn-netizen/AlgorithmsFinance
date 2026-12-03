@@ -1,0 +1,3 @@
+window,number_assets,minimum_N,maximum_N,seconds,peak_memory_mib
+one_year,40,8760,8760,7.568551833,0.7625770568847656
+five_years,40,43822,43822,138.528300667,3.491382598876953

@@ -1,0 +1,367 @@
+Correctness HardiKhushi/baseline: worked example and 15,000 event results agree
+Correctness HardiKhushi/revised: worked example and 15,000 event results agree
+Correctness LiuHaina/baseline: worked example and 15,000 event results agree
+Correctness LiuHaina/revised: worked example and 15,000 event results agree
+Correctness WelscherYannick/baseline: worked example and 15,000 event results agree
+Correctness WelscherYannick/revised: worked example and 15,000 event results agree
+Timing 10,000 buildup seed=42 WelscherYannick/baseline
+  median 1.533140s
+Timing 10,000 buildup seed=42 LiuHaina/baseline
+  median 5.976301s
+Timing 10,000 buildup seed=42 LiuHaina/revised
+  median 0.014988s
+Timing 10,000 buildup seed=42 WelscherYannick/revised
+  median 0.007518s
+Timing 10,000 buildup seed=42 HardiKhushi/baseline
+  median 4.329264s
+Timing 10,000 buildup seed=42 HardiKhushi/revised
+  median 0.016914s
+Timing 10,000 buildup seed=43 HardiKhushi/revised
+  median 0.017340s
+Timing 10,000 buildup seed=43 LiuHaina/revised
+  median 0.014677s
+Timing 10,000 buildup seed=43 WelscherYannick/baseline
+  median 1.531383s
+Timing 10,000 buildup seed=43 WelscherYannick/revised
+  median 0.007511s
+Timing 10,000 buildup seed=43 HardiKhushi/baseline
+  median 4.264289s
+Timing 10,000 buildup seed=43 LiuHaina/baseline
+  median 5.986706s
+Timing 10,000 buildup seed=44 LiuHaina/baseline
+  median 5.984499s
+Timing 10,000 buildup seed=44 HardiKhushi/baseline
+  median 4.301163s
+Timing 10,000 buildup seed=44 HardiKhushi/revised
+  median 0.017000s
+Timing 10,000 buildup seed=44 LiuHaina/revised
+  median 0.014979s
+Timing 10,000 buildup seed=44 WelscherYannick/baseline
+  median 1.522069s
+Timing 10,000 buildup seed=44 WelscherYannick/revised
+  median 0.007509s
+Timing 10,000 crowded seed=42 WelscherYannick/baseline
+  median 1.531878s
+Timing 10,000 crowded seed=42 HardiKhushi/revised
+  median 0.015616s
+Timing 10,000 crowded seed=42 HardiKhushi/baseline
+  median 4.318997s
+Timing 10,000 crowded seed=42 LiuHaina/baseline
+  median 6.034186s
+Timing 10,000 crowded seed=42 LiuHaina/revised
+  median 0.013841s
+Timing 10,000 crowded seed=42 WelscherYannick/revised
+  median 0.006599s
+Timing 10,000 crowded seed=43 HardiKhushi/baseline
+  median 4.293495s
+Timing 10,000 crowded seed=43 WelscherYannick/revised
+  median 0.006597s
+Timing 10,000 crowded seed=43 LiuHaina/baseline
+  median 5.987380s
+Timing 10,000 crowded seed=43 HardiKhushi/revised
+  median 0.015687s
+Timing 10,000 crowded seed=43 LiuHaina/revised
+  median 0.014037s
+Timing 10,000 crowded seed=43 WelscherYannick/baseline
+  median 1.535036s
+Timing 10,000 crowded seed=44 LiuHaina/baseline
+  median 5.987180s
+Timing 10,000 crowded seed=44 HardiKhushi/revised
+  median 0.015946s
+Timing 10,000 crowded seed=44 WelscherYannick/revised
+  median 0.006635s
+Timing 10,000 crowded seed=44 WelscherYannick/baseline
+  median 1.529596s
+Timing 10,000 crowded seed=44 LiuHaina/revised
+  median 0.013887s
+Timing 10,000 crowded seed=44 HardiKhushi/baseline
+  median 4.341473s
+Timing 10,000 mixed seed=42 LiuHaina/baseline
+  median 0.830443s
+Timing 10,000 mixed seed=42 HardiKhushi/revised
+  median 0.017950s
+Timing 10,000 mixed seed=42 WelscherYannick/revised
+  median 0.008931s
+Timing 10,000 mixed seed=42 LiuHaina/revised
+  median 0.016522s
+Timing 10,000 mixed seed=42 WelscherYannick/baseline
+  median 0.219628s
+Timing 10,000 mixed seed=42 HardiKhushi/baseline
+  median 0.628537s
+Timing 10,000 mixed seed=43 HardiKhushi/baseline
+  median 0.680310s
+Timing 10,000 mixed seed=43 LiuHaina/revised
+  median 0.016471s
+Timing 10,000 mixed seed=43 HardiKhushi/revised
+  median 0.018149s
+Timing 10,000 mixed seed=43 WelscherYannick/revised
+  median 0.009010s
+Timing 10,000 mixed seed=43 WelscherYannick/baseline
+  median 0.231170s
+Timing 10,000 mixed seed=43 LiuHaina/baseline
+  median 0.879901s
+Timing 10,000 mixed seed=44 WelscherYannick/revised
+  median 0.009032s
+Timing 10,000 mixed seed=44 HardiKhushi/revised
+  median 0.018089s
+Timing 10,000 mixed seed=44 WelscherYannick/baseline
+  median 0.220826s
+Timing 10,000 mixed seed=44 HardiKhushi/baseline
+  median 0.646090s
+Timing 10,000 mixed seed=44 LiuHaina/revised
+  median 0.016624s
+Timing 10,000 mixed seed=44 LiuHaina/baseline
+  median 0.828389s
+Timing 10,000 sweep seed=42 LiuHaina/revised
+  median 0.018064s
+Timing 10,000 sweep seed=42 WelscherYannick/revised
+  median 0.009193s
+Timing 10,000 sweep seed=42 WelscherYannick/baseline
+  median 1.434236s
+Timing 10,000 sweep seed=42 LiuHaina/baseline
+  median 5.711410s
+Timing 10,000 sweep seed=42 HardiKhushi/baseline
+  median 5.340326s
+Timing 10,000 sweep seed=42 HardiKhushi/revised
+  median 0.019733s
+Timing 10,000 sweep seed=43 HardiKhushi/baseline
+  median 5.312298s
+Timing 10,000 sweep seed=43 WelscherYannick/revised
+  median 0.009091s
+Timing 10,000 sweep seed=43 LiuHaina/revised
+  median 0.018039s
+Timing 10,000 sweep seed=43 WelscherYannick/baseline
+  median 1.408618s
+Timing 10,000 sweep seed=43 LiuHaina/baseline
+  median 5.893342s
+Timing 10,000 sweep seed=43 HardiKhushi/revised
+  median 0.019731s
+Timing 10,000 sweep seed=44 HardiKhushi/revised
+  median 0.019436s
+Timing 10,000 sweep seed=44 LiuHaina/revised
+  median 0.018717s
+Timing 10,000 sweep seed=44 LiuHaina/baseline
+  median 5.985334s
+Timing 10,000 sweep seed=44 WelscherYannick/revised
+  median 0.010837s
+Timing 10,000 sweep seed=44 HardiKhushi/baseline
+  median 5.415245s
+Timing 10,000 sweep seed=44 WelscherYannick/baseline
+  median 1.421669s
+Timing 10,000 cancel_churn seed=42 HardiKhushi/revised
+  median 0.013222s
+Timing 10,000 cancel_churn seed=42 LiuHaina/baseline
+  median 0.010589s
+Timing 10,000 cancel_churn seed=42 WelscherYannick/baseline
+  median 0.009036s
+Timing 10,000 cancel_churn seed=42 HardiKhushi/baseline
+  median 0.012005s
+Timing 10,000 cancel_churn seed=42 WelscherYannick/revised
+  median 0.006208s
+Timing 10,000 cancel_churn seed=42 LiuHaina/revised
+  median 0.011538s
+Timing 10,000 cancel_churn seed=43 LiuHaina/baseline
+  median 0.010552s
+Timing 10,000 cancel_churn seed=43 HardiKhushi/baseline
+  median 0.011995s
+Timing 10,000 cancel_churn seed=43 WelscherYannick/revised
+  median 0.006281s
+Timing 10,000 cancel_churn seed=43 LiuHaina/revised
+  median 0.011621s
+Timing 10,000 cancel_churn seed=43 WelscherYannick/baseline
+  median 0.008715s
+Timing 10,000 cancel_churn seed=43 HardiKhushi/revised
+  median 0.013486s
+Timing 10,000 cancel_churn seed=44 WelscherYannick/revised
+  median 0.006185s
+Timing 10,000 cancel_churn seed=44 HardiKhushi/baseline
+  median 0.012053s
+Timing 10,000 cancel_churn seed=44 LiuHaina/baseline
+  median 0.010650s
+Timing 10,000 cancel_churn seed=44 WelscherYannick/baseline
+  median 0.008885s
+Timing 10,000 cancel_churn seed=44 LiuHaina/revised
+  median 0.011693s
+Timing 10,000 cancel_churn seed=44 HardiKhushi/revised
+  median 0.013374s
+Timing 100,000 buildup seed=42 WelscherYannick/revised
+  median 0.096473s
+Timing 100,000 buildup seed=42 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 buildup seed=42 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 buildup seed=42 HardiKhushi/revised
+  median 0.190498s
+Timing 100,000 buildup seed=42 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 buildup seed=42 LiuHaina/revised
+  median 0.177120s
+Timing 100,000 buildup seed=43 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 buildup seed=43 LiuHaina/revised
+  median 0.185441s
+Timing 100,000 buildup seed=43 WelscherYannick/revised
+  median 0.095333s
+Timing 100,000 buildup seed=43 HardiKhushi/revised
+  median 0.192587s
+Timing 100,000 buildup seed=43 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 buildup seed=43 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 buildup seed=44 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 buildup seed=44 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 buildup seed=44 LiuHaina/revised
+  median 0.174727s
+Timing 100,000 buildup seed=44 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 buildup seed=44 HardiKhushi/revised
+  median 0.195104s
+Timing 100,000 buildup seed=44 WelscherYannick/revised
+  median 0.094875s
+Timing 100,000 crowded seed=42 WelscherYannick/revised
+  median 0.086555s
+Timing 100,000 crowded seed=42 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 crowded seed=42 LiuHaina/revised
+  median 0.167447s
+Timing 100,000 crowded seed=42 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 crowded seed=42 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 crowded seed=42 HardiKhushi/revised
+  median 0.183452s
+Timing 100,000 crowded seed=43 LiuHaina/revised
+  median 0.170899s
+Timing 100,000 crowded seed=43 WelscherYannick/revised
+  median 0.087223s
+Timing 100,000 crowded seed=43 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 crowded seed=43 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 crowded seed=43 HardiKhushi/revised
+  median 0.186084s
+Timing 100,000 crowded seed=43 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 crowded seed=44 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 crowded seed=44 HardiKhushi/revised
+  median 0.184857s
+Timing 100,000 crowded seed=44 WelscherYannick/revised
+  median 0.086045s
+Timing 100,000 crowded seed=44 LiuHaina/revised
+  median 0.163104s
+Timing 100,000 crowded seed=44 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 crowded seed=44 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 mixed seed=42 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 mixed seed=42 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 mixed seed=42 WelscherYannick/revised
+  median 0.089552s
+Timing 100,000 mixed seed=42 HardiKhushi/revised
+  median 0.178819s
+Timing 100,000 mixed seed=42 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 mixed seed=42 LiuHaina/revised
+  median 0.164111s
+Timing 100,000 mixed seed=43 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 mixed seed=43 WelscherYannick/revised
+  median 0.090538s
+Timing 100,000 mixed seed=43 LiuHaina/revised
+  median 0.164190s
+Timing 100,000 mixed seed=43 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 mixed seed=43 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 mixed seed=43 HardiKhushi/revised
+  median 0.181760s
+Timing 100,000 mixed seed=44 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 mixed seed=44 LiuHaina/revised
+  median 0.167581s
+Timing 100,000 mixed seed=44 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 mixed seed=44 WelscherYannick/revised
+  median 0.090719s
+Timing 100,000 mixed seed=44 HardiKhushi/revised
+  median 0.178262s
+Timing 100,000 mixed seed=44 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 sweep seed=42 WelscherYannick/revised
+  median 0.114530s
+Timing 100,000 sweep seed=42 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 sweep seed=42 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 sweep seed=42 HardiKhushi/revised
+  median 0.232805s
+Timing 100,000 sweep seed=42 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 sweep seed=42 LiuHaina/revised
+  median 0.206279s
+Timing 100,000 sweep seed=43 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 sweep seed=43 WelscherYannick/revised
+  median 0.113675s
+Timing 100,000 sweep seed=43 HardiKhushi/revised
+  median 0.230600s
+Timing 100,000 sweep seed=43 LiuHaina/revised
+  median 0.212583s
+Timing 100,000 sweep seed=43 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 sweep seed=43 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 sweep seed=44 HardiKhushi/revised
+  median 0.235248s
+Timing 100,000 sweep seed=44 WelscherYannick/revised
+  median 0.112402s
+Timing 100,000 sweep seed=44 LiuHaina/revised
+  median 0.215051s
+Timing 100,000 sweep seed=44 HardiKhushi/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 sweep seed=44 WelscherYannick/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 sweep seed=44 LiuHaina/baseline
+  stopped at trial limit; no full measured sample
+Timing 100,000 cancel_churn seed=42 LiuHaina/revised
+  median 0.118973s
+Timing 100,000 cancel_churn seed=42 WelscherYannick/baseline
+  median 0.089340s
+Timing 100,000 cancel_churn seed=42 HardiKhushi/baseline
+  median 0.122470s
+Timing 100,000 cancel_churn seed=42 LiuHaina/baseline
+  median 0.106939s
+Timing 100,000 cancel_churn seed=42 WelscherYannick/revised
+  median 0.063081s
+Timing 100,000 cancel_churn seed=42 HardiKhushi/revised
+  median 0.134046s
+Timing 100,000 cancel_churn seed=43 HardiKhushi/baseline
+  median 0.121785s
+Timing 100,000 cancel_churn seed=43 LiuHaina/revised
+  median 0.118522s
+Timing 100,000 cancel_churn seed=43 LiuHaina/baseline
+  median 0.107146s
+Timing 100,000 cancel_churn seed=43 HardiKhushi/revised
+  median 0.137208s
+Timing 100,000 cancel_churn seed=43 WelscherYannick/revised
+  median 0.063627s
+Timing 100,000 cancel_churn seed=43 WelscherYannick/baseline
+  median 0.087877s
+Timing 100,000 cancel_churn seed=44 HardiKhushi/revised
+  median 0.135620s
+Timing 100,000 cancel_churn seed=44 LiuHaina/baseline
+  median 0.107585s
+Timing 100,000 cancel_churn seed=44 LiuHaina/revised
+  median 0.118481s
+Timing 100,000 cancel_churn seed=44 HardiKhushi/baseline
+  median 0.120573s
+Timing 100,000 cancel_churn seed=44 WelscherYannick/revised
+  median 0.063094s
+Timing 100,000 cancel_churn seed=44 WelscherYannick/baseline
+  median 0.087867s
+Benchmark finished; source hashes and final-state agreement verified.

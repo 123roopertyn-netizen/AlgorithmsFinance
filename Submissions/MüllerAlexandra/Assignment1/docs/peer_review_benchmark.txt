@@ -1,0 +1,80 @@
+Assignment 1 peer-review benchmark
+==================================
+
+Workload: deterministic mixed order stream, seed 42.
+Timed scope: fresh order-book creation and replay only. Input generation,
+imports, validation digesting, and reporting were outside the timed section.
+All completed runs had stable output digests. The three submissions produced
+the same digest for each shared workload size.
+
+Name: Müller Alexandra
+Version: A
+Events: 10,000
+Runs: 5
+Median time: 0.544569 s
+
+Name: Müller Alexandra
+Version: B
+Events: 10,000
+Runs: 5
+Median time: 0.040730 s
+
+Name: Khushi Hardi
+Version: A
+Events: 10,000
+Runs: 5
+Median time: 0.715874 s
+
+Name: Khushi Hardi
+Version: B
+Events: 10,000
+Runs: 5
+Median time: 0.048727 s
+
+Name: Haina Liu
+Version: A
+Events: 10,000
+Runs: 5
+Median time: 0.979243 s
+
+Name: Haina Liu
+Version: B
+Events: 10,000
+Runs: 5
+Median time: 0.056327 s
+
+Name: Müller Alexandra
+Version: A
+Events: 100,000
+Runs: 3
+Median time: 87.759148 s
+
+Name: Müller Alexandra
+Version: B
+Events: 100,000
+Runs: 3
+Median time: 0.461860 s
+
+Name: Khushi Hardi
+Version: A
+Events: 100,000
+Runs: 3
+Median time: 89.781361 s
+
+Name: Khushi Hardi
+Version: B
+Events: 100,000
+Runs: 3
+Median time: 0.533332 s
+
+Name: Haina Liu
+Version: A
+Events: 100,000
+Runs: 3
+Median time: 133.700172 s
+
+Name: Haina Liu
+Version: B
+Events: 100,000
+Runs: 3
+Median time: 0.415286 s
