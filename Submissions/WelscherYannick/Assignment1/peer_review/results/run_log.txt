@@ -1,0 +1,441 @@
+python: Python 3.13.15
+copies: <work>/welscher <work>/garv <work>/huize (from Submissions/)
+=== 2026-12-03 17:09:05 START inputs: python3 bench/make_data.py
+buildup_1000_s42_l1000.jsonl.gz               9b3054be934ed3df
+buildup_1000_s43_l1000.jsonl.gz               037e723135ac3bb6
+buildup_1000_s44_l1000.jsonl.gz               6bc6459b09796ef5
+buildup_10000_s42_l1000.jsonl.gz              441db8ecf3710311
+buildup_10000_s43_l1000.jsonl.gz              25f25e183271ebce
+buildup_10000_s44_l1000.jsonl.gz              a2392b86e396c336
+buildup_100000_s42_l1000.jsonl.gz             3d6ffabf40ead705
+buildup_100000_s43_l1000.jsonl.gz             e949f2e93500a226
+buildup_100000_s44_l1000.jsonl.gz             16ddbfcc41557482
+crowded_1000_s42_l1000.jsonl.gz               30053d0b678d452f
+crowded_1000_s43_l1000.jsonl.gz               5ea0ceea89148c35
+crowded_1000_s44_l1000.jsonl.gz               1ee8aace9734c93c
+crowded_10000_s42_l1000.jsonl.gz              112bc3ad120eb436
+crowded_10000_s43_l1000.jsonl.gz              0d482988b03a4ca3
+crowded_10000_s44_l1000.jsonl.gz              d4c3778717962bf4
+crowded_100000_s42_l1000.jsonl.gz             e96395f4d3db4ecc
+crowded_100000_s43_l1000.jsonl.gz             d0fc59f1a3636aee
+crowded_100000_s44_l1000.jsonl.gz             832a37991a5816f2
+mixed_1000_s42_l1000.jsonl.gz                 8c3455dc8370f2e0
+mixed_1000_s43_l1000.jsonl.gz                 002a4bb66fdd24f9
+mixed_1000_s44_l1000.jsonl.gz                 051284b7198e345b
+mixed_10000_s42_l1000.jsonl.gz                f5a027da6b31209d
+mixed_10000_s43_l1000.jsonl.gz                2e6f1d4dfc78d46a
+mixed_10000_s44_l1000.jsonl.gz                b9a68b87f1922d1d
+mixed_100000_s42_l1000.jsonl.gz               83aa4dfb3468228d
+mixed_100000_s43_l1000.jsonl.gz               1ef72b12ab563ce6
+mixed_100000_s44_l1000.jsonl.gz               d015100d548d4d1b
+sweep_1000_s42_l1000.jsonl.gz                 e4ec73a1792d215d
+sweep_1000_s43_l1000.jsonl.gz                 11619704e2b389d1
+sweep_1000_s44_l1000.jsonl.gz                 ea3de66deeef120f
+sweep_10000_s42_l1000.jsonl.gz                c507559642124455
+sweep_10000_s43_l1000.jsonl.gz                c855424b4a836ad1
+sweep_10000_s44_l1000.jsonl.gz                ff72b1d7292b6dba
+sweep_100000_s42_l1000.jsonl.gz               cb15a30b8541947f
+sweep_100000_s43_l1000.jsonl.gz               fccad62402602a0f
+sweep_100000_s44_l1000.jsonl.gz               8896f6c5b343ed34
+cancel_churn_1000_s42_l1000.jsonl.gz          2994e992735f3a2a
+cancel_churn_1000_s43_l1000.jsonl.gz          1a3972c9c249f09d
+cancel_churn_1000_s44_l1000.jsonl.gz          3418127dc6ba01bd
+cancel_churn_10000_s42_l1000.jsonl.gz         7aef5f014e6d1e5d
+cancel_churn_10000_s43_l1000.jsonl.gz         02e85c19c30f2b61
+cancel_churn_10000_s44_l1000.jsonl.gz         533fbc3a190e00d9
+cancel_churn_100000_s42_l1000.jsonl.gz        d633254ec2c5e732
+cancel_churn_100000_s43_l1000.jsonl.gz        332836860cd12dd3
+cancel_churn_100000_s44_l1000.jsonl.gz        b7509b134016db7c
+mixed_1000000_s42_l1000.jsonl.gz              f607056fe5724e55
+buildup_1000000_s42_l1000.jsonl.gz            00c6667cd39145e7
+buildup_10000_s42_l4.jsonl.gz                 112bc3ad120eb436
+buildup_100000_s42_l4.jsonl.gz                e96395f4d3db4ecc
+{"buildup": true, "crowded": true, "mixed": true, "sweep": true, "cancel_churn": true}
+=== 2026-12-03 17:09:26 END inputs rc=0 after 21 s
+ef7f31545addf576e6071cc20a5930f3e2ed93bfef96d4968150fad763d7fe7d  <work>/welscher/generate_orders.py
+ef7f31545addf576e6071cc20a5930f3e2ed93bfef96d4968150fad763d7fe7d  <work>/garv/generate_orders.py
+ef7f31545addf576e6071cc20a5930f3e2ed93bfef96d4968150fad763d7fe7d  <work>/huize/generate_orders.py
+welscher tests rc=0
+=== 2026-12-03 17:09:35 START welscher_own: python3 <peer_review>/scripts/own_welscher_b.py <work>/welscher <peer_review>/results/own_welscher_B.json
+timing B buildup          1000 s42: ok median 0.00047870795242488384
+timing B buildup          1000 s43: ok median 0.0004972920287400484
+timing B buildup          1000 s44: ok median 0.00048520800191909075
+timing B crowded          1000 s42: ok median 0.00038333400152623653
+timing B crowded          1000 s43: ok median 0.00038337503792718053
+timing B crowded          1000 s44: ok median 0.0003921249881386757
+timing B mixed            1000 s42: ok median 0.0004960829974152148
+timing B mixed            1000 s43: ok median 0.0004889999981969595
+timing B mixed            1000 s44: ok median 0.000495542015414685
+timing B sweep            1000 s42: ok median 0.0005751660210080445
+timing B sweep            1000 s43: ok median 0.0005836670170538127
+timing B sweep            1000 s44: ok median 0.0005886669969186187
+timing B cancel_churn     1000 s42: ok median 0.00037979200715199113
+timing B cancel_churn     1000 s43: ok median 0.000387999985832721
+timing B cancel_churn     1000 s44: ok median 0.00038129102904349566
+timing B buildup         10000 s42: ok median 0.00458700000308454
+timing B buildup         10000 s43: ok median 0.004632542026229203
+timing B buildup         10000 s44: ok median 0.00466770795173943
+timing B crowded         10000 s42: ok median 0.004135916999075562
+timing B crowded         10000 s43: ok median 0.004086792003363371
+timing B crowded         10000 s44: ok median 0.0041784580098465085
+timing B mixed           10000 s42: ok median 0.005346834019292146
+timing B mixed           10000 s43: ok median 0.005212875024881214
+timing B mixed           10000 s44: ok median 0.005213750002440065
+timing B sweep           10000 s42: ok median 0.005576582974754274
+timing B sweep           10000 s43: ok median 0.0056042500073090196
+timing B sweep           10000 s44: ok median 0.005580459022894502
+timing B cancel_churn    10000 s42: ok median 0.003761791973374784
+timing B cancel_churn    10000 s43: ok median 0.0036850409815087914
+timing B cancel_churn    10000 s44: ok median 0.003742749977391213
+timing B buildup        100000 s42: ok median 0.05791954096639529
+timing B buildup        100000 s43: ok median 0.060013583046384156
+timing B buildup        100000 s44: ok median 0.06477808300405741
+timing B crowded        100000 s42: ok median 0.059286875010002404
+timing B crowded        100000 s43: ok median 0.05482108297292143
+timing B crowded        100000 s44: ok median 0.0575669159879908
+timing B mixed          100000 s42: ok median 0.05345620802836493
+timing B mixed          100000 s43: ok median 0.05238112498773262
+timing B mixed          100000 s44: ok median 0.052905916003510356
+timing B sweep          100000 s42: ok median 0.06936195795424283
+timing B sweep          100000 s43: ok median 0.06716158305061981
+timing B sweep          100000 s44: ok median 0.07084104197565466
+timing B cancel_churn   100000 s42: ok median 0.03774854203220457
+timing B cancel_churn   100000 s43: ok median 0.03762983297929168
+timing B cancel_churn   100000 s44: ok median 0.03813512501074001
+timing B mixed         1000000 s42: ok median 0.6794585410389118
+timing B buildup       1000000 s42: ok median 1.414158875006251
+latency B buildup         10000 s42: p50 459 ns
+latency B buildup         10000 s43: p50 458 ns
+latency B buildup         10000 s44: p50 459 ns
+latency B crowded         10000 s42: p50 417 ns
+latency B crowded         10000 s43: p50 417 ns
+latency B crowded         10000 s44: p50 417 ns
+latency B mixed           10000 s42: p50 500 ns
+latency B mixed           10000 s43: p50 500 ns
+latency B mixed           10000 s44: p50 500 ns
+latency B sweep           10000 s42: p50 459 ns
+latency B sweep           10000 s43: p50 500 ns
+latency B sweep           10000 s44: p50 459 ns
+latency B cancel_churn    10000 s42: p50 417 ns
+latency B cancel_churn    10000 s43: p50 417 ns
+latency B cancel_churn    10000 s44: p50 417 ns
+latency B buildup        100000 s42: p50 542 ns
+latency B buildup        100000 s43: p50 542 ns
+latency B buildup        100000 s44: p50 542 ns
+latency B crowded        100000 s42: p50 500 ns
+latency B crowded        100000 s43: p50 500 ns
+latency B crowded        100000 s44: p50 500 ns
+latency B mixed          100000 s42: p50 500 ns
+latency B mixed          100000 s43: p50 500 ns
+latency B mixed          100000 s44: p50 500 ns
+latency B sweep          100000 s42: p50 541 ns
+latency B sweep          100000 s43: p50 541 ns
+latency B sweep          100000 s44: p50 541 ns
+latency B cancel_churn   100000 s42: p50 417 ns
+latency B cancel_churn   100000 s43: p50 417 ns
+latency B cancel_churn   100000 s44: p50 417 ns
+memory B buildup         10000 s42: rc 0
+memory B buildup         10000 s43: rc 0
+memory B buildup         10000 s44: rc 0
+memory B crowded         10000 s42: rc 0
+memory B crowded         10000 s43: rc 0
+memory B crowded         10000 s44: rc 0
+memory B mixed           10000 s42: rc 0
+memory B mixed           10000 s43: rc 0
+memory B mixed           10000 s44: rc 0
+memory B sweep           10000 s42: rc 0
+memory B sweep           10000 s43: rc 0
+memory B sweep           10000 s44: rc 0
+memory B cancel_churn    10000 s42: rc 0
+memory B cancel_churn    10000 s43: rc 0
+memory B cancel_churn    10000 s44: rc 0
+memory B buildup        100000 s42: rc 0
+memory B buildup        100000 s43: rc 0
+memory B buildup        100000 s44: rc 0
+memory B crowded        100000 s42: rc 0
+memory B crowded        100000 s43: rc 0
+memory B crowded        100000 s44: rc 0
+memory B mixed          100000 s42: rc 0
+memory B mixed          100000 s43: rc 0
+memory B mixed          100000 s44: rc 0
+memory B sweep          100000 s42: rc 0
+memory B sweep          100000 s43: rc 0
+memory B sweep          100000 s44: rc 0
+memory B cancel_churn   100000 s42: rc 0
+memory B cancel_churn   100000 s43: rc 0
+memory B cancel_churn   100000 s44: rc 0
+wrote <peer_review>/results/own_welscher_B.json
+=== 2026-12-03 17:10:32 END welscher_own rc=0 after 57 s
+garv tests rc=0
+=== 2026-12-03 17:10:32 START garv_own: python3 -B <peer_review>/scripts/own_garv_b.py <work>/garv <work>/welscher/data/generated
+B buildup seed=42 M=1000
+B buildup seed=42 M=10000
+B buildup seed=42 M=100000
+B buildup seed=43 M=1000
+B buildup seed=43 M=10000
+B buildup seed=43 M=100000
+B buildup seed=44 M=1000
+B buildup seed=44 M=10000
+B buildup seed=44 M=100000
+B crowded seed=42 M=1000
+B crowded seed=42 M=10000
+B crowded seed=42 M=100000
+B crowded seed=43 M=1000
+B crowded seed=43 M=10000
+B crowded seed=43 M=100000
+B crowded seed=44 M=1000
+B crowded seed=44 M=10000
+B crowded seed=44 M=100000
+B mixed seed=42 M=1000
+B mixed seed=42 M=10000
+B mixed seed=42 M=100000
+B mixed seed=43 M=1000
+B mixed seed=43 M=10000
+B mixed seed=43 M=100000
+B mixed seed=44 M=1000
+B mixed seed=44 M=10000
+B mixed seed=44 M=100000
+B sweep seed=42 M=1000
+B sweep seed=42 M=10000
+B sweep seed=42 M=100000
+B sweep seed=43 M=1000
+B sweep seed=43 M=10000
+B sweep seed=43 M=100000
+B sweep seed=44 M=1000
+B sweep seed=44 M=10000
+B sweep seed=44 M=100000
+B cancel_churn seed=42 M=1000
+B cancel_churn seed=42 M=10000
+B cancel_churn seed=42 M=100000
+B cancel_churn seed=43 M=1000
+B cancel_churn seed=43 M=10000
+B cancel_churn seed=43 M=100000
+B cancel_churn seed=44 M=1000
+B cancel_churn seed=44 M=10000
+B cancel_churn seed=44 M=100000
+B million-event attempt
+done
+=== 2026-12-03 17:11:33 END garv_own rc=0 after 61 s
+huize tests rc=0
+=== 2026-12-03 17:11:33 START huize_own: python3 -m scripts.benchmark --versions B --event-counts 1000 10000 100000 --seeds 42 43 44 --repeats 5 --time-limit 3 --output results_b/full_results.csv --metadata results_b/full_environment.json
+[1/45] B buildup M=1000 seed=42
+[2/45] B buildup M=1000 seed=43
+[3/45] B buildup M=1000 seed=44
+[4/45] B buildup M=10000 seed=42
+[5/45] B buildup M=10000 seed=43
+[6/45] B buildup M=10000 seed=44
+[7/45] B buildup M=100000 seed=42
+[8/45] B buildup M=100000 seed=43
+[9/45] B buildup M=100000 seed=44
+[10/45] B crowded M=1000 seed=42
+[11/45] B crowded M=1000 seed=43
+[12/45] B crowded M=1000 seed=44
+[13/45] B crowded M=10000 seed=42
+[14/45] B crowded M=10000 seed=43
+[15/45] B crowded M=10000 seed=44
+[16/45] B crowded M=100000 seed=42
+[17/45] B crowded M=100000 seed=43
+[18/45] B crowded M=100000 seed=44
+[19/45] B mixed M=1000 seed=42
+[20/45] B mixed M=1000 seed=43
+[21/45] B mixed M=1000 seed=44
+[22/45] B mixed M=10000 seed=42
+[23/45] B mixed M=10000 seed=43
+[24/45] B mixed M=10000 seed=44
+[25/45] B mixed M=100000 seed=42
+[26/45] B mixed M=100000 seed=43
+[27/45] B mixed M=100000 seed=44
+[28/45] B sweep M=1000 seed=42
+[29/45] B sweep M=1000 seed=43
+[30/45] B sweep M=1000 seed=44
+[31/45] B sweep M=10000 seed=42
+[32/45] B sweep M=10000 seed=43
+[33/45] B sweep M=10000 seed=44
+[34/45] B sweep M=100000 seed=42
+[35/45] B sweep M=100000 seed=43
+[36/45] B sweep M=100000 seed=44
+[37/45] B cancel_churn M=1000 seed=42
+[38/45] B cancel_churn M=1000 seed=43
+[39/45] B cancel_churn M=1000 seed=44
+[40/45] B cancel_churn M=10000 seed=42
+[41/45] B cancel_churn M=10000 seed=43
+[42/45] B cancel_churn M=10000 seed=44
+[43/45] B cancel_churn M=100000 seed=42
+[44/45] B cancel_churn M=100000 seed=43
+[45/45] B cancel_churn M=100000 seed=44
+results_b/full_results.csv
+=== 2026-12-03 17:11:57 END huize_own rc=0 after 24 s
+=== 2026-12-03 17:11:57 START huize_latency_detail: python3 -m scripts.benchmark_latency_detail --events 10000 --seed 42 --scenarios mixed buildup --versions B --output results_b/latency_detail.csv
+[1/2] B mixed
+[2/2] B buildup
+results_b/latency_detail.csv
+=== 2026-12-03 17:11:57 END huize_latency_detail rc=0 after 0 s
+=== 2026-12-03 17:11:57 START same_harness_welscher: python3 -I <peer_review>/scripts/neutral_b.py welscher <work>/welscher <work>/welscher/data/generated <peer_review>/results/same_harness_welscher.json
+replay welscher buildup          1000 s42:      0.50 ms
+replay welscher crowded          1000 s42:      0.39 ms
+replay welscher mixed            1000 s42:      0.50 ms
+replay welscher sweep            1000 s42:      0.60 ms
+replay welscher cancel_churn     1000 s42:      0.38 ms
+replay welscher buildup         10000 s42:      4.77 ms
+replay welscher crowded         10000 s42:      4.21 ms
+replay welscher mixed           10000 s42:      5.61 ms
+replay welscher sweep           10000 s42:      5.78 ms
+replay welscher cancel_churn    10000 s42:      3.87 ms
+replay welscher buildup        100000 s42:     62.83 ms
+replay welscher crowded        100000 s42:     53.65 ms
+replay welscher mixed          100000 s42:     55.55 ms
+replay welscher sweep          100000 s42:     72.52 ms
+replay welscher cancel_churn   100000 s42:     38.60 ms
+replay welscher buildup        100000 s43:     56.63 ms
+replay welscher buildup        100000 s44:     57.73 ms
+replay welscher crowded        100000 s43:     52.83 ms
+replay welscher crowded        100000 s44:     52.83 ms
+replay welscher mixed          100000 s43:     53.87 ms
+replay welscher mixed          100000 s44:     53.82 ms
+replay welscher sweep          100000 s43:     77.30 ms
+replay welscher sweep          100000 s44:     68.62 ms
+replay welscher cancel_churn   100000 s43:     38.93 ms
+replay welscher cancel_churn   100000 s44:     38.53 ms
+replay welscher buildup       1000000 s42:   1293.43 ms
+replay welscher mixed         1000000 s42:    633.46 ms
+latency welscher buildup     : p50 541 ns p99 3333 ns
+latency welscher crowded     : p50 459 ns p99 1250 ns
+latency welscher mixed       : p50 542 ns p99 2083 ns
+latency welscher sweep       : p50 541 ns p99 3875 ns
+latency welscher cancel_churn: p50 458 ns p99 667 ns
+memory welscher buildup     : book 20956160 B, peak 20965808 B, 100000 orders
+memory welscher crowded     : book 21260256 B, peak 21261264 B, 100000 orders
+memory welscher mixed       : book 3813352 B, peak 3965784 B, 15113 orders
+memory welscher sweep       : book 8657448 B, peak 15332992 B, 39936 orders
+memory welscher cancel_churn: book 648 B, peak 1256 B, 0 orders
+sale welscher l1000 10%: 3.61 ms, 4990 fills
+sale welscher l1000 100%: 30.56 ms, 49988 fills
+sale welscher l4 10%: 2.61 ms, 4950 fills
+sale welscher l4 100%: 26.85 ms, 49863 fills
+crosscheck welscher buildup         10000: 98e23f3830bf fills 0
+crosscheck welscher crowded         10000: 1a83c33be163 fills 0
+crosscheck welscher mixed           10000: c4861823e7d9 fills 3926
+crosscheck welscher sweep           10000: 9e5f4fa2a061 fills 5035
+crosscheck welscher cancel_churn    10000: abaa41ab3ec9 fills 0
+crosscheck welscher buildup        100000: d77107863f38 fills 0
+crosscheck welscher crowded        100000: 59bc59decc1c fills 0
+crosscheck welscher mixed          100000: abdf4f968801 fills 38988
+crosscheck welscher sweep          100000: cc69bee4b7b7 fills 50035
+crosscheck welscher cancel_churn   100000: d1273d8997bc fills 0
+crosscheck welscher mixed         1000000: 1794cea88998 fills 390558
+wrote <peer_review>/results/same_harness_welscher.json
+=== 2026-12-03 17:12:32 END same_harness_welscher rc=0 after 35 s
+=== 2026-12-03 17:12:32 START same_harness_garv: python3 -I <peer_review>/scripts/neutral_b.py garv <work>/garv <work>/welscher/data/generated <peer_review>/results/same_harness_garv.json
+replay garv buildup          1000 s42:      1.31 ms
+replay garv crowded          1000 s42:      1.21 ms
+replay garv mixed            1000 s42:      1.31 ms
+replay garv sweep            1000 s42:      1.59 ms
+replay garv cancel_churn     1000 s42:      1.09 ms
+replay garv buildup         10000 s42:     13.07 ms
+replay garv crowded         10000 s42:     12.31 ms
+replay garv mixed           10000 s42:     13.70 ms
+replay garv sweep           10000 s42:     15.59 ms
+replay garv cancel_churn    10000 s42:     10.87 ms
+replay garv buildup        100000 s42:    141.86 ms
+replay garv crowded        100000 s42:    131.21 ms
+replay garv mixed          100000 s42:    138.41 ms
+replay garv sweep          100000 s42:    168.81 ms
+replay garv cancel_churn   100000 s42:    109.99 ms
+replay garv buildup        100000 s43:    140.70 ms
+replay garv buildup        100000 s44:    140.34 ms
+replay garv crowded        100000 s43:    130.98 ms
+replay garv crowded        100000 s44:    131.02 ms
+replay garv mixed          100000 s43:    137.92 ms
+replay garv mixed          100000 s44:    142.45 ms
+replay garv sweep          100000 s43:    178.27 ms
+replay garv sweep          100000 s44:    173.34 ms
+replay garv cancel_churn   100000 s43:    109.67 ms
+replay garv cancel_churn   100000 s44:    109.17 ms
+replay garv buildup       1000000 s42:   1657.26 ms
+replay garv mixed         1000000 s42:   1456.65 ms
+latency garv buildup     : p50 1458 ns p99 5333 ns
+latency garv crowded     : p50 1375 ns p99 1834 ns
+latency garv mixed       : p50 1458 ns p99 5542 ns
+latency garv sweep       : p50 1542 ns p99 10708 ns
+latency garv cancel_churn: p50 1250 ns p99 1709 ns
+memory garv buildup     : book 30630228 B, peak 30635004 B, 100000 orders
+memory garv crowded     : book 30856612 B, peak 30856908 B, 100000 orders
+memory garv mixed       : book 5309232 B, peak 5313360 B, 15113 orders
+memory garv sweep       : book 12531072 B, peak 23073072 B, 39936 orders
+memory garv cancel_churn: book 1696 B, peak 2352 B, 0 orders
+sale garv l1000 10%: 7.20 ms, 4990 fills
+sale garv l1000 100%: 69.69 ms, 49988 fills
+sale garv l4 10%: 5.91 ms, 4950 fills
+sale garv l4 100%: 55.76 ms, 49863 fills
+crosscheck garv buildup         10000: 98e23f3830bf fills 0
+crosscheck garv crowded         10000: 1a83c33be163 fills 0
+crosscheck garv mixed           10000: c4861823e7d9 fills 3926
+crosscheck garv sweep           10000: 9e5f4fa2a061 fills 5035
+crosscheck garv cancel_churn    10000: abaa41ab3ec9 fills 0
+crosscheck garv buildup        100000: d77107863f38 fills 0
+crosscheck garv crowded        100000: 59bc59decc1c fills 0
+crosscheck garv mixed          100000: abdf4f968801 fills 38988
+crosscheck garv sweep          100000: cc69bee4b7b7 fills 50035
+crosscheck garv cancel_churn   100000: d1273d8997bc fills 0
+crosscheck garv mixed         1000000: 1794cea88998 fills 390558
+wrote <peer_review>/results/same_harness_garv.json
+=== 2026-12-03 17:13:30 END same_harness_garv rc=0 after 58 s
+=== 2026-12-03 17:13:30 START same_harness_huize: python3 -I <peer_review>/scripts/neutral_b.py huize <work>/huize <work>/welscher/data/generated <peer_review>/results/same_harness_huize.json
+replay huize buildup          1000 s42:      1.30 ms
+replay huize crowded          1000 s42:      1.19 ms
+replay huize mixed            1000 s42:      1.20 ms
+replay huize sweep            1000 s42:      1.44 ms
+replay huize cancel_churn     1000 s42:      0.94 ms
+replay huize buildup         10000 s42:     13.22 ms
+replay huize crowded         10000 s42:     12.52 ms
+replay huize mixed           10000 s42:     12.50 ms
+replay huize sweep           10000 s42:     14.06 ms
+replay huize cancel_churn    10000 s42:      9.32 ms
+replay huize buildup        100000 s42:    146.32 ms
+replay huize crowded        100000 s42:    147.55 ms
+replay huize mixed          100000 s42:    126.35 ms
+replay huize sweep          100000 s42:    158.88 ms
+replay huize cancel_churn   100000 s42:     92.23 ms
+replay huize buildup        100000 s43:    162.59 ms
+replay huize buildup        100000 s44:    160.99 ms
+replay huize crowded        100000 s43:    150.70 ms
+replay huize crowded        100000 s44:    151.62 ms
+replay huize mixed          100000 s43:    126.24 ms
+replay huize mixed          100000 s44:    135.81 ms
+replay huize sweep          100000 s43:    162.51 ms
+replay huize sweep          100000 s44:    161.97 ms
+replay huize cancel_churn   100000 s43:     92.49 ms
+replay huize cancel_churn   100000 s44:     92.42 ms
+replay huize buildup       1000000 s42:   2285.71 ms
+replay huize mixed         1000000 s42:   1339.36 ms
+latency huize buildup     : p50 1375 ns p99 4250 ns
+latency huize crowded     : p50 1333 ns p99 1750 ns
+latency huize mixed       : p50 1375 ns p99 3958 ns
+latency huize sweep       : p50 1375 ns p99 5875 ns
+latency huize cancel_churn: p50 1042 ns p99 1458 ns
+memory huize buildup     : book 23324792 B, peak 23334720 B, 100000 orders
+memory huize crowded     : book 23665128 B, peak 23666056 B, 100000 orders
+memory huize mixed       : book 4154080 B, peak 4270416 B, 15113 orders
+memory huize sweep       : book 9586392 B, peak 17226064 B, 39936 orders
+memory huize cancel_churn: book 1224 B, peak 2080 B, 0 orders
+sale huize l1000 10%: 4.32 ms, 4990 fills
+sale huize l1000 100%: 42.04 ms, 49988 fills
+sale huize l4 10%: 3.64 ms, 4950 fills
+sale huize l4 100%: 34.83 ms, 49863 fills
+crosscheck huize buildup         10000: 98e23f3830bf fills 0
+crosscheck huize crowded         10000: 1a83c33be163 fills 0
+crosscheck huize mixed           10000: c4861823e7d9 fills 3926
+crosscheck huize sweep           10000: 9e5f4fa2a061 fills 5035
+crosscheck huize cancel_churn    10000: abaa41ab3ec9 fills 0
+crosscheck huize buildup        100000: d77107863f38 fills 0
+crosscheck huize crowded        100000: 59bc59decc1c fills 0
+crosscheck huize mixed          100000: abdf4f968801 fills 38988
+crosscheck huize sweep          100000: cc69bee4b7b7 fills 50035
+crosscheck huize cancel_churn   100000: d1273d8997bc fills 0
+crosscheck huize mixed         1000000: 1794cea88998 fills 390558
+wrote <peer_review>/results/same_harness_huize.json
+=== 2026-12-03 17:14:30 END same_harness_huize rc=0 after 60 s
+=== 2026-12-03 17:14:30 START compare: python3 -I <peer_review>/scripts/compare.py <peer_review>/results
+wrote <peer_review>/results/comparison.md <peer_review>/results/summary.json
+=== 2026-12-03 17:14:30 END compare rc=0 after 0 s
+=== 2026-12-03 17:14:30 ALL DONE

@@ -1,0 +1,11 @@
+version,scenario,seed,event_count,group,category,sample_count,median_us,p95_us,p99_us,percentile_convention
+B-indexed,mixed,42,10000,overall,all,10000,1.291,2.417,3.959,nearest rank
+B-indexed,mixed,42,10000,position,early_10pct,1000,1.250,2.417,3.709,nearest rank
+B-indexed,mixed,42,10000,position,late_10pct,1000,1.292,2.458,4.167,nearest rank
+B-indexed,mixed,42,10000,event_type,CANCEL,2438,0.583,1.041,1.167,nearest rank
+B-indexed,mixed,42,10000,event_type,LIMIT,6075,1.334,2.166,3.084,nearest rank
+B-indexed,mixed,42,10000,event_type,MARKET_SELL,1487,1.292,4.041,6.084,nearest rank
+B-indexed,buildup,42,10000,overall,all,10000,1.292,1.792,2.125,nearest rank
+B-indexed,buildup,42,10000,position,early_10pct,1000,1.333,1.750,2.125,nearest rank
+B-indexed,buildup,42,10000,position,late_10pct,1000,1.292,1.625,1.833,nearest rank
+B-indexed,buildup,42,10000,event_type,LIMIT,10000,1.292,1.792,2.125,nearest rank

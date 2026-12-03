@@ -1,0 +1,20 @@
+test_best_price_before_fifo (test_order_book.ContractTests.test_best_price_before_fifo) ... ok
+test_cancel_after_full_fill_and_unknown (test_order_book.ContractTests.test_cancel_after_full_fill_and_unknown) ... ok
+test_cancel_before_and_after_partial_fill (test_order_book.ContractTests.test_cancel_before_and_after_partial_fill) ... ok
+test_crossing_limit_buy_executes_at_resting_ask (test_order_book.ContractTests.test_crossing_limit_buy_executes_at_resting_ask) ... ok
+test_crossing_limit_sell_and_noncrossing_residual (test_order_book.ContractTests.test_crossing_limit_sell_and_noncrossing_residual) ... ok
+test_duplicate_live_and_nonincreasing_sequence (test_order_book.ContractTests.test_duplicate_live_and_nonincreasing_sequence) ... ok
+test_empty_book_market_sell (test_order_book.ContractTests.test_empty_book_market_sell) ... ok
+test_fifo_uses_arrival_not_identifier (test_order_book.ContractTests.test_fifo_uses_arrival_not_identifier) ... ok
+test_long_queue_at_one_price (test_order_book.ContractTests.test_long_queue_at_one_price) ... ok
+test_one_order_rests (test_order_book.ContractTests.test_one_order_rests) ... ok
+test_partial_fill_preserves_priority (test_order_book.ContractTests.test_partial_fill_preserves_priority) ... ok
+test_rejections_are_atomic_and_do_not_advance_sequence (test_order_book.ContractTests.test_rejections_are_atomic_and_do_not_advance_sequence) ... ok
+test_smaller_exact_and_oversized_sales (test_order_book.ContractTests.test_smaller_exact_and_oversized_sales) ... ok
+test_worked_example (test_order_book.ContractTests.test_worked_example) ... ok
+test_versions_agree_after_every_generated_event (test_order_book.EquivalenceTests.test_versions_agree_after_every_generated_event) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.140s
+
+OK

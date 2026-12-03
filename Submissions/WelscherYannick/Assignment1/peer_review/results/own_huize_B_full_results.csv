@@ -1,0 +1,361 @@
+version,scenario,seed,event_count,phase,repeat,status,completed_events,elapsed_seconds,throughput_events_per_second,latency_median_us,latency_p95_us,latency_p99_us,active_order_peak,price_level_peak,final_active_orders,final_price_levels,fill_count,makers_touched,price_levels_visited,maker_scans,traced_peak_bytes,notes
+B-indexed,buildup,42,1000,replay,1,completed,1000,0.001363958,733160.406,,,,,,1000,805,,,,,,
+B-indexed,buildup,42,1000,replay,2,completed,1000,0.001460917,684501.582,,,,,,1000,805,,,,,,
+B-indexed,buildup,42,1000,replay,3,completed,1000,0.001333250,750046.864,,,,,,1000,805,,,,,,
+B-indexed,buildup,42,1000,replay,4,completed,1000,0.001333667,749812.346,,,,,,1000,805,,,,,,
+B-indexed,buildup,42,1000,replay,5,completed,1000,0.001324041,755263.594,,,,,,1000,805,,,,,,
+B-indexed,buildup,42,1000,replay_median,median,completed,1000,0.001333667,749812.346,,,,,,,,,,,,,
+B-indexed,buildup,42,1000,latency_instrumented,1,completed,1000,0.001531125,,1.417,1.542,1.750,1000,805,1000,805,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,buildup,42,1000,memory,1,completed,1000,,,,,,,,1000,805,,,,,456584,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=456348
+B-indexed,buildup,43,1000,replay,1,completed,1000,0.001350334,740557.505,,,,,,1000,801,,,,,,
+B-indexed,buildup,43,1000,replay,2,completed,1000,0.001426791,700873.491,,,,,,1000,801,,,,,,
+B-indexed,buildup,43,1000,replay,3,completed,1000,0.001353917,738597.711,,,,,,1000,801,,,,,,
+B-indexed,buildup,43,1000,replay,4,completed,1000,0.001337542,747640.093,,,,,,1000,801,,,,,,
+B-indexed,buildup,43,1000,replay,5,completed,1000,0.001320042,757551.683,,,,,,1000,801,,,,,,
+B-indexed,buildup,43,1000,replay_median,median,completed,1000,0.001350334,740557.505,,,,,,,,,,,,,
+B-indexed,buildup,43,1000,latency_instrumented,1,completed,1000,0.001545458,,1.417,1.583,1.792,1000,801,1000,801,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,buildup,43,1000,memory,1,completed,1000,,,,,,,,1000,801,,,,,455168,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=455020
+B-indexed,buildup,44,1000,replay,1,completed,1000,0.001331458,751056.369,,,,,,1000,775,,,,,,
+B-indexed,buildup,44,1000,replay,2,completed,1000,0.001410333,709052.414,,,,,,1000,775,,,,,,
+B-indexed,buildup,44,1000,replay,3,completed,1000,0.001348709,741449.792,,,,,,1000,775,,,,,,
+B-indexed,buildup,44,1000,replay,4,completed,1000,0.001336709,748105.975,,,,,,1000,775,,,,,,
+B-indexed,buildup,44,1000,replay,5,completed,1000,0.001324375,755073.156,,,,,,1000,775,,,,,,
+B-indexed,buildup,44,1000,replay_median,median,completed,1000,0.001336709,748105.975,,,,,,,,,,,,,
+B-indexed,buildup,44,1000,latency_instrumented,1,completed,1000,0.001528917,,1.417,1.542,1.709,1000,775,1000,775,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,buildup,44,1000,memory,1,completed,1000,,,,,,,,1000,775,,,,,446576,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=446428
+B-indexed,buildup,42,10000,replay,1,completed,10000,0.013623666,734016.819,,,,,,10000,1977,,,,,,
+B-indexed,buildup,42,10000,replay,2,completed,10000,0.013607125,734909.102,,,,,,10000,1977,,,,,,
+B-indexed,buildup,42,10000,replay,3,completed,10000,0.014272541,700646.088,,,,,,10000,1977,,,,,,
+B-indexed,buildup,42,10000,replay,4,completed,10000,0.013646625,732781.916,,,,,,10000,1977,,,,,,
+B-indexed,buildup,42,10000,replay,5,completed,10000,0.014868167,672577.864,,,,,,10000,1977,,,,,,
+B-indexed,buildup,42,10000,replay_median,median,completed,10000,0.013646625,732781.916,,,,,,,,,,,,,
+B-indexed,buildup,42,10000,latency_instrumented,1,completed,10000,0.015950375,,1.416,1.667,1.917,10000,1977,10000,1977,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,buildup,42,10000,memory,1,completed,10000,,,,,,,,10000,1977,,,,,2485440,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=2485204
+B-indexed,buildup,43,10000,replay,1,completed,10000,0.013380750,747342.263,,,,,,10000,1989,,,,,,
+B-indexed,buildup,43,10000,replay,2,completed,10000,0.014172458,705593.907,,,,,,10000,1989,,,,,,
+B-indexed,buildup,43,10000,replay,3,completed,10000,0.013688792,730524.651,,,,,,10000,1989,,,,,,
+B-indexed,buildup,43,10000,replay,4,completed,10000,0.014833041,674170.590,,,,,,10000,1989,,,,,,
+B-indexed,buildup,43,10000,replay,5,completed,10000,0.013609666,734771.888,,,,,,10000,1989,,,,,,
+B-indexed,buildup,43,10000,replay_median,median,completed,10000,0.013688792,730524.651,,,,,,,,,,,,,
+B-indexed,buildup,43,10000,latency_instrumented,1,completed,10000,0.015858166,,1.416,1.625,1.791,10000,1989,10000,1989,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,buildup,43,10000,memory,1,completed,10000,,,,,,,,10000,1989,,,,,2488288,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=2488052
+B-indexed,buildup,44,10000,replay,1,completed,10000,0.013777917,725799.120,,,,,,10000,1987,,,,,,
+B-indexed,buildup,44,10000,replay,2,completed,10000,0.013535458,738800.267,,,,,,10000,1987,,,,,,
+B-indexed,buildup,44,10000,replay,3,completed,10000,0.014529625,688249.008,,,,,,10000,1987,,,,,,
+B-indexed,buildup,44,10000,replay,4,completed,10000,0.013544334,738316.112,,,,,,10000,1987,,,,,,
+B-indexed,buildup,44,10000,replay,5,completed,10000,0.013387292,746977.056,,,,,,10000,1987,,,,,,
+B-indexed,buildup,44,10000,replay_median,median,completed,10000,0.013544334,738316.112,,,,,,,,,,,,,
+B-indexed,buildup,44,10000,latency_instrumented,1,completed,10000,0.018798875,,1.416,1.625,1.833,10000,1987,10000,1987,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,buildup,44,10000,memory,1,completed,10000,,,,,,,,10000,1987,,,,,2485888,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=2485652
+B-indexed,buildup,42,100000,replay,1,completed,100000,0.148571500,673076.600,,,,,,100000,2000,,,,,,
+B-indexed,buildup,42,100000,replay,2,completed,100000,0.171950167,581563.843,,,,,,100000,2000,,,,,,
+B-indexed,buildup,42,100000,replay,3,completed,100000,0.147157125,679545.758,,,,,,100000,2000,,,,,,
+B-indexed,buildup,42,100000,replay,4,completed,100000,0.144965292,689820.292,,,,,,100000,2000,,,,,,
+B-indexed,buildup,42,100000,replay,5,completed,100000,0.158524166,630818.648,,,,,,100000,2000,,,,,,
+B-indexed,buildup,42,100000,replay_median,median,completed,100000,0.148571500,673076.600,,,,,,,,,,,,,
+B-indexed,buildup,42,100000,latency_instrumented,1,completed,100000,0.178277083,,1.458,2.125,5.333,100000,2000,100000,2000,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,buildup,42,100000,memory,1,completed,100000,,,,,,,,100000,2000,,,,,23324784,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=23324548
+B-indexed,buildup,43,100000,replay,1,completed,100000,0.144334167,692836.645,,,,,,100000,2000,,,,,,
+B-indexed,buildup,43,100000,replay,2,completed,100000,0.171058500,584595.328,,,,,,100000,2000,,,,,,
+B-indexed,buildup,43,100000,replay,3,completed,100000,0.153227209,652625.605,,,,,,100000,2000,,,,,,
+B-indexed,buildup,43,100000,replay,4,completed,100000,0.174594125,572756.959,,,,,,100000,2000,,,,,,
+B-indexed,buildup,43,100000,replay,5,completed,100000,0.144696208,691103.114,,,,,,100000,2000,,,,,,
+B-indexed,buildup,43,100000,replay_median,median,completed,100000,0.153227209,652625.605,,,,,,,,,,,,,
+B-indexed,buildup,43,100000,latency_instrumented,1,completed,100000,0.171670834,,1.458,1.875,4.459,100000,2000,100000,2000,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,buildup,43,100000,memory,1,completed,100000,,,,,,,,100000,2000,,,,,23309680,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=23309444
+B-indexed,buildup,44,100000,replay,1,completed,100000,0.141680208,705814.887,,,,,,100000,2000,,,,,,
+B-indexed,buildup,44,100000,replay,2,completed,100000,0.155901542,641430.474,,,,,,100000,2000,,,,,,
+B-indexed,buildup,44,100000,replay,3,completed,100000,0.146611709,682073.762,,,,,,100000,2000,,,,,,
+B-indexed,buildup,44,100000,replay,4,completed,100000,0.175808125,568801.925,,,,,,100000,2000,,,,,,
+B-indexed,buildup,44,100000,replay,5,completed,100000,0.161224459,620253.283,,,,,,100000,2000,,,,,,
+B-indexed,buildup,44,100000,replay_median,median,completed,100000,0.155901542,641430.474,,,,,,,,,,,,,
+B-indexed,buildup,44,100000,latency_instrumented,1,completed,100000,0.170776959,,1.417,1.875,4.542,100000,2000,100000,2000,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,buildup,44,100000,memory,1,completed,100000,,,,,,,,100000,2000,,,,,23296976,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=23296740
+B-indexed,crowded,42,1000,replay,1,completed,1000,0.001244125,803777.746,,,,,,1000,8,,,,,,
+B-indexed,crowded,42,1000,replay,2,completed,1000,0.001294042,772772.454,,,,,,1000,8,,,,,,
+B-indexed,crowded,42,1000,replay,3,completed,1000,0.001240125,806370.298,,,,,,1000,8,,,,,,
+B-indexed,crowded,42,1000,replay,4,completed,1000,0.001264541,790800.771,,,,,,1000,8,,,,,,
+B-indexed,crowded,42,1000,replay,5,completed,1000,0.001217208,821552.282,,,,,,1000,8,,,,,,
+B-indexed,crowded,42,1000,replay_median,median,completed,1000,0.001244125,803777.746,,,,,,,,,,,,,
+B-indexed,crowded,42,1000,latency_instrumented,1,completed,1000,0.001407834,,1.292,1.417,2.041,1000,8,1000,8,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,crowded,42,1000,memory,1,completed,1000,,,,,,,,1000,8,,,,,214592,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=214356
+B-indexed,crowded,43,1000,replay,1,completed,1000,0.001229500,813338.762,,,,,,1000,8,,,,,,
+B-indexed,crowded,43,1000,replay,2,completed,1000,0.001278584,782115.210,,,,,,1000,8,,,,,,
+B-indexed,crowded,43,1000,replay,3,completed,1000,0.001221208,818861.312,,,,,,1000,8,,,,,,
+B-indexed,crowded,43,1000,replay,4,completed,1000,0.001225375,816076.719,,,,,,1000,8,,,,,,
+B-indexed,crowded,43,1000,replay,5,completed,1000,0.001235375,809470.804,,,,,,1000,8,,,,,,
+B-indexed,crowded,43,1000,replay_median,median,completed,1000,0.001229500,813338.762,,,,,,,,,,,,,
+B-indexed,crowded,43,1000,latency_instrumented,1,completed,1000,0.001428750,,1.292,1.417,2.083,1000,8,1000,8,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,crowded,43,1000,memory,1,completed,1000,,,,,,,,1000,8,,,,,214472,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=214236
+B-indexed,crowded,44,1000,replay,1,completed,1000,0.001226375,815411.276,,,,,,1000,8,,,,,,
+B-indexed,crowded,44,1000,replay,2,completed,1000,0.001274583,784570.298,,,,,,1000,8,,,,,,
+B-indexed,crowded,44,1000,replay,3,completed,1000,0.001221750,818498.063,,,,,,1000,8,,,,,,
+B-indexed,crowded,44,1000,replay,4,completed,1000,0.001206042,829158.512,,,,,,1000,8,,,,,,
+B-indexed,crowded,44,1000,replay,5,completed,1000,0.001240834,805909.566,,,,,,1000,8,,,,,,
+B-indexed,crowded,44,1000,replay_median,median,completed,1000,0.001226375,815411.276,,,,,,,,,,,,,
+B-indexed,crowded,44,1000,latency_instrumented,1,completed,1000,0.001408959,,1.292,1.417,2.125,1000,8,1000,8,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,crowded,44,1000,memory,1,completed,1000,,,,,,,,1000,8,,,,,214472,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=214236
+B-indexed,crowded,42,10000,replay,1,completed,10000,0.013104250,763111.204,,,,,,10000,8,,,,,,
+B-indexed,crowded,42,10000,replay,2,completed,10000,0.013426500,744795.742,,,,,,10000,8,,,,,,
+B-indexed,crowded,42,10000,replay,3,completed,10000,0.012838792,778889.475,,,,,,10000,8,,,,,,
+B-indexed,crowded,42,10000,replay,4,completed,10000,0.013936042,717563.852,,,,,,10000,8,,,,,,
+B-indexed,crowded,42,10000,replay,5,completed,10000,0.012597667,793797.773,,,,,,10000,8,,,,,,
+B-indexed,crowded,42,10000,replay_median,median,completed,10000,0.013104250,763111.204,,,,,,,,,,,,,
+B-indexed,crowded,42,10000,latency_instrumented,1,completed,10000,0.014862709,,1.333,1.459,1.958,10000,8,10000,8,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,crowded,42,10000,memory,1,completed,10000,,,,,,,,10000,8,,,,,1988376,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=1988140
+B-indexed,crowded,43,10000,replay,1,completed,10000,0.013026375,767673.280,,,,,,10000,8,,,,,,
+B-indexed,crowded,43,10000,replay,2,completed,10000,0.012795875,781501.853,,,,,,10000,8,,,,,,
+B-indexed,crowded,43,10000,replay,3,completed,10000,0.012759917,783704.157,,,,,,10000,8,,,,,,
+B-indexed,crowded,43,10000,replay,4,completed,10000,0.013339334,749662.615,,,,,,10000,8,,,,,,
+B-indexed,crowded,43,10000,replay,5,completed,10000,0.012861083,777539.495,,,,,,10000,8,,,,,,
+B-indexed,crowded,43,10000,replay_median,median,completed,10000,0.012861083,777539.495,,,,,,,,,,,,,
+B-indexed,crowded,43,10000,latency_instrumented,1,completed,10000,0.015558083,,1.333,1.417,1.667,10000,8,10000,8,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,crowded,43,10000,memory,1,completed,10000,,,,,,,,10000,8,,,,,1988376,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=1988140
+B-indexed,crowded,44,10000,replay,1,completed,10000,0.012801625,781150.830,,,,,,10000,8,,,,,,
+B-indexed,crowded,44,10000,replay,2,completed,10000,0.012492042,800509.638,,,,,,10000,8,,,,,,
+B-indexed,crowded,44,10000,replay,3,completed,10000,0.015264542,655113.006,,,,,,10000,8,,,,,,
+B-indexed,crowded,44,10000,replay,4,completed,10000,0.012922791,773826.644,,,,,,10000,8,,,,,,
+B-indexed,crowded,44,10000,replay,5,completed,10000,0.013976375,715493.106,,,,,,10000,8,,,,,,
+B-indexed,crowded,44,10000,replay_median,median,completed,10000,0.012922791,773826.644,,,,,,,,,,,,,
+B-indexed,crowded,44,10000,latency_instrumented,1,completed,10000,0.014769208,,1.333,1.417,1.542,10000,8,10000,8,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,crowded,44,10000,memory,1,completed,10000,,,,,,,,10000,8,,,,,1988608,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=1988372
+B-indexed,crowded,42,100000,replay,1,completed,100000,0.137894959,725189.671,,,,,,100000,8,,,,,,
+B-indexed,crowded,42,100000,replay,2,completed,100000,0.149570917,668579.173,,,,,,100000,8,,,,,,
+B-indexed,crowded,42,100000,replay,3,completed,100000,0.146454916,682803.983,,,,,,100000,8,,,,,,
+B-indexed,crowded,42,100000,replay,4,completed,100000,0.164688417,607207.245,,,,,,100000,8,,,,,,
+B-indexed,crowded,42,100000,replay,5,completed,100000,0.144421917,692415.681,,,,,,100000,8,,,,,,
+B-indexed,crowded,42,100000,replay_median,median,completed,100000,0.146454916,682803.983,,,,,,,,,,,,,
+B-indexed,crowded,42,100000,latency_instrumented,1,completed,100000,0.168462667,,1.375,1.709,2.291,100000,8,100000,8,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,crowded,42,100000,memory,1,completed,100000,,,,,,,,100000,8,,,,,23665064,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=23664828
+B-indexed,crowded,43,100000,replay,1,completed,100000,0.139133667,718733.303,,,,,,100000,8,,,,,,
+B-indexed,crowded,43,100000,replay,2,completed,100000,0.155486209,643143.856,,,,,,100000,8,,,,,,
+B-indexed,crowded,43,100000,replay,3,completed,100000,0.139121041,718798.532,,,,,,100000,8,,,,,,
+B-indexed,crowded,43,100000,replay,4,completed,100000,0.158462375,631064.630,,,,,,100000,8,,,,,,
+B-indexed,crowded,43,100000,replay,5,completed,100000,0.139206875,718355.325,,,,,,100000,8,,,,,,
+B-indexed,crowded,43,100000,replay_median,median,completed,100000,0.139206875,718355.325,,,,,,,,,,,,,
+B-indexed,crowded,43,100000,latency_instrumented,1,completed,100000,0.160306167,,1.375,1.583,2.041,100000,8,100000,8,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,crowded,43,100000,memory,1,completed,100000,,,,,,,,100000,8,,,,,23665000,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=23664764
+B-indexed,crowded,44,100000,replay,1,completed,100000,0.146286000,683592.415,,,,,,100000,8,,,,,,
+B-indexed,crowded,44,100000,replay,2,completed,100000,0.166527541,600501.271,,,,,,100000,8,,,,,,
+B-indexed,crowded,44,100000,replay,3,completed,100000,0.144678041,691189.895,,,,,,100000,8,,,,,,
+B-indexed,crowded,44,100000,replay,4,completed,100000,0.175591333,569504.191,,,,,,100000,8,,,,,,
+B-indexed,crowded,44,100000,replay,5,completed,100000,0.145288625,688285.129,,,,,,100000,8,,,,,,
+B-indexed,crowded,44,100000,replay_median,median,completed,100000,0.146286000,683592.415,,,,,,,,,,,,,
+B-indexed,crowded,44,100000,latency_instrumented,1,completed,100000,0.172283875,,1.416,1.750,2.209,100000,8,100000,8,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,crowded,44,100000,memory,1,completed,100000,,,,,,,,100000,8,,,,,23665184,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=23664948
+B-indexed,mixed,42,1000,replay,1,completed,1000,0.001211583,825366.501,,,,,,138,124,,,,,,
+B-indexed,mixed,42,1000,replay,2,completed,1000,0.001216750,821861.510,,,,,,138,124,,,,,,
+B-indexed,mixed,42,1000,replay,3,completed,1000,0.001206625,828757.925,,,,,,138,124,,,,,,
+B-indexed,mixed,42,1000,replay,4,completed,1000,0.001198375,834463.365,,,,,,138,124,,,,,,
+B-indexed,mixed,42,1000,replay,5,completed,1000,0.001212250,824912.330,,,,,,138,124,,,,,,
+B-indexed,mixed,42,1000,replay_median,median,completed,1000,0.001211583,825366.501,,,,,,,,,,,,,
+B-indexed,mixed,42,1000,latency_instrumented,1,completed,1000,0.001438959,,1.334,2.417,4.000,140,126,138,124,374,374,359,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,mixed,42,1000,memory,1,completed,1000,,,,,,,,138,124,,,,,69176,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=67564
+B-indexed,mixed,43,1000,replay,1,completed,1000,0.001218542,820652.885,,,,,,179,159,,,,,,
+B-indexed,mixed,43,1000,replay,2,completed,1000,0.001208375,827557.687,,,,,,179,159,,,,,,
+B-indexed,mixed,43,1000,replay,3,completed,1000,0.001228125,814249.358,,,,,,179,159,,,,,,
+B-indexed,mixed,43,1000,replay,4,completed,1000,0.001191250,839454.361,,,,,,179,159,,,,,,
+B-indexed,mixed,43,1000,replay,5,completed,1000,0.001193459,837900.610,,,,,,179,159,,,,,,
+B-indexed,mixed,43,1000,replay_median,median,completed,1000,0.001208375,827557.687,,,,,,,,,,,,,
+B-indexed,mixed,43,1000,latency_instrumented,1,completed,1000,0.001433875,,1.334,2.292,3.667,181,161,179,159,354,354,341,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,mixed,43,1000,memory,1,completed,1000,,,,,,,,179,159,,,,,85576,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=84588
+B-indexed,mixed,44,1000,replay,1,completed,1000,0.001244042,803831.375,,,,,,162,152,,,,,,
+B-indexed,mixed,44,1000,replay,2,completed,1000,0.001241875,805234.023,,,,,,162,152,,,,,,
+B-indexed,mixed,44,1000,replay,3,completed,1000,0.001237375,808162.465,,,,,,162,152,,,,,,
+B-indexed,mixed,44,1000,replay,4,completed,1000,0.001226292,815466.469,,,,,,162,152,,,,,,
+B-indexed,mixed,44,1000,replay,5,completed,1000,0.001220209,819531.736,,,,,,162,152,,,,,,
+B-indexed,mixed,44,1000,replay_median,median,completed,1000,0.001237375,808162.465,,,,,,,,,,,,,
+B-indexed,mixed,44,1000,latency_instrumented,1,completed,1000,0.001482875,,1.334,2.792,4.500,162,152,162,152,390,390,381,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,mixed,44,1000,memory,1,completed,1000,,,,,,,,162,152,,,,,79800,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=79564
+B-indexed,mixed,42,10000,replay,1,completed,10000,0.013290584,752412.386,,,,,,1587,747,,,,,,
+B-indexed,mixed,42,10000,replay,2,completed,10000,0.012923292,773796.646,,,,,,1587,747,,,,,,
+B-indexed,mixed,42,10000,replay,3,completed,10000,0.012819875,780038.809,,,,,,1587,747,,,,,,
+B-indexed,mixed,42,10000,replay,4,completed,10000,0.013043166,766685.020,,,,,,1587,747,,,,,,
+B-indexed,mixed,42,10000,replay,5,completed,10000,0.013082791,764362.895,,,,,,1587,747,,,,,,
+B-indexed,mixed,42,10000,replay_median,median,completed,10000,0.013043166,766685.020,,,,,,,,,,,,,
+B-indexed,mixed,42,10000,latency_instrumented,1,completed,10000,0.015854750,,1.416,2.833,4.875,1588,752,1587,747,3926,3926,3853,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,mixed,42,10000,memory,1,completed,10000,,,,,,,,1587,747,,,,,621360,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=604532
+B-indexed,mixed,43,10000,replay,1,completed,10000,0.013246584,754911.607,,,,,,1622,740,,,,,,
+B-indexed,mixed,43,10000,replay,2,completed,10000,0.013195458,757836.523,,,,,,1622,740,,,,,,
+B-indexed,mixed,43,10000,replay,3,completed,10000,0.013076875,764708.693,,,,,,1622,740,,,,,,
+B-indexed,mixed,43,10000,replay,4,completed,10000,0.012973875,770779.741,,,,,,1622,740,,,,,,
+B-indexed,mixed,43,10000,replay,5,completed,10000,0.012645333,790805.587,,,,,,1622,740,,,,,,
+B-indexed,mixed,43,10000,replay_median,median,completed,10000,0.013076875,764708.693,,,,,,,,,,,,,
+B-indexed,mixed,43,10000,latency_instrumented,1,completed,10000,0.015851250,,1.416,2.875,5.416,1634,753,1622,740,3905,3905,3811,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,mixed,43,10000,memory,1,completed,10000,,,,,,,,1622,740,,,,,560960,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=557132
+B-indexed,mixed,44,10000,replay,1,completed,10000,0.012876750,776593.471,,,,,,1491,697,,,,,,
+B-indexed,mixed,44,10000,replay,2,completed,10000,0.012792708,781695.322,,,,,,1491,697,,,,,,
+B-indexed,mixed,44,10000,replay,3,completed,10000,0.012796500,781463.682,,,,,,1491,697,,,,,,
+B-indexed,mixed,44,10000,replay,4,completed,10000,0.012728667,785628.220,,,,,,1491,697,,,,,,
+B-indexed,mixed,44,10000,replay,5,completed,10000,0.012782292,782332.309,,,,,,1491,697,,,,,,
+B-indexed,mixed,44,10000,replay_median,median,completed,10000,0.012792708,781695.322,,,,,,,,,,,,,
+B-indexed,mixed,44,10000,latency_instrumented,1,completed,10000,0.016069958,,1.417,3.041,5.292,1495,717,1491,697,4002,4002,3908,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,mixed,44,10000,memory,1,completed,10000,,,,,,,,1491,697,,,,,606696,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=576364
+B-indexed,mixed,42,100000,replay,1,completed,100000,0.135368375,738724.979,,,,,,15113,846,,,,,,
+B-indexed,mixed,42,100000,replay,2,completed,100000,0.133919333,746718.176,,,,,,15113,846,,,,,,
+B-indexed,mixed,42,100000,replay,3,completed,100000,0.136806708,730958.309,,,,,,15113,846,,,,,,
+B-indexed,mixed,42,100000,replay,4,completed,100000,0.131589041,759941.704,,,,,,15113,846,,,,,,
+B-indexed,mixed,42,100000,replay,5,completed,100000,0.132785417,753094.747,,,,,,15113,846,,,,,,
+B-indexed,mixed,42,100000,replay_median,median,completed,100000,0.133919333,746718.176,,,,,,,,,,,,,
+B-indexed,mixed,42,100000,latency_instrumented,1,completed,100000,0.159492333,,1.416,2.834,4.708,15118,894,15113,846,38988,38988,37945,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,mixed,42,100000,memory,1,completed,100000,,,,,,,,15113,846,,,,,4267952,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=4161652
+B-indexed,mixed,43,100000,replay,1,completed,100000,0.128977708,775327.780,,,,,,15357,867,,,,,,
+B-indexed,mixed,43,100000,replay,2,completed,100000,0.131558292,760119.324,,,,,,15357,867,,,,,,
+B-indexed,mixed,43,100000,replay,3,completed,100000,0.134924667,741154.322,,,,,,15357,867,,,,,,
+B-indexed,mixed,43,100000,replay,4,completed,100000,0.130657000,765362.744,,,,,,15357,867,,,,,,
+B-indexed,mixed,43,100000,replay,5,completed,100000,0.131846750,758456.314,,,,,,15357,867,,,,,,
+B-indexed,mixed,43,100000,replay_median,median,completed,100000,0.131558292,760119.324,,,,,,,,,,,,,
+B-indexed,mixed,43,100000,latency_instrumented,1,completed,100000,0.164043334,,1.458,2.917,4.916,15358,908,15357,867,38797,38797,37739,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,mixed,43,100000,memory,1,completed,100000,,,,,,,,15357,867,,,,,4215504,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=4213844
+B-indexed,mixed,44,100000,replay,1,completed,100000,0.128805167,776366.371,,,,,,15155,850,,,,,,
+B-indexed,mixed,44,100000,replay,2,completed,100000,0.130718459,765002.899,,,,,,15155,850,,,,,,
+B-indexed,mixed,44,100000,replay,3,completed,100000,0.130936875,763726.796,,,,,,15155,850,,,,,,
+B-indexed,mixed,44,100000,replay,4,completed,100000,0.136567667,732237.741,,,,,,15155,850,,,,,,
+B-indexed,mixed,44,100000,replay,5,completed,100000,0.137912958,725095.027,,,,,,15155,850,,,,,,
+B-indexed,mixed,44,100000,replay_median,median,completed,100000,0.130936875,763726.796,,,,,,,,,,,,,
+B-indexed,mixed,44,100000,latency_instrumented,1,completed,100000,0.159797458,,1.417,2.958,4.791,15158,884,15155,850,39216,39216,38243,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,mixed,44,100000,memory,1,completed,100000,,,,,,,,15155,850,,,,,4280216,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=4164948
+B-indexed,sweep,42,1000,replay,1,completed,1000,0.001467875,681256.932,,,,,,411,341,,,,,,
+B-indexed,sweep,42,1000,replay,2,completed,1000,0.001557542,642037.257,,,,,,411,341,,,,,,
+B-indexed,sweep,42,1000,replay,3,completed,1000,0.001483750,673967.984,,,,,,411,341,,,,,,
+B-indexed,sweep,42,1000,replay,4,completed,1000,0.001489167,671516.364,,,,,,411,341,,,,,,
+B-indexed,sweep,42,1000,replay,5,completed,1000,0.001569333,637213.405,,,,,,411,341,,,,,,
+B-indexed,sweep,42,1000,replay_median,median,completed,1000,0.001489167,671516.364,,,,,,,,,,,,,
+B-indexed,sweep,42,1000,latency_instrumented,1,completed,1000,0.001799875,,1.459,3.875,6.208,800,661,411,341,496,496,427,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,sweep,42,1000,memory,1,completed,1000,,,,,,,,411,341,,,,,362960,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=217724
+B-indexed,sweep,43,1000,replay,1,completed,1000,0.001568334,637619.282,,,,,,389,323,,,,,,
+B-indexed,sweep,43,1000,replay,2,completed,1000,0.001659209,602696.818,,,,,,389,323,,,,,,
+B-indexed,sweep,43,1000,replay,3,completed,1000,0.001514667,660211.120,,,,,,389,323,,,,,,
+B-indexed,sweep,43,1000,replay,4,completed,1000,0.001541875,648561.000,,,,,,389,323,,,,,,
+B-indexed,sweep,43,1000,replay,5,completed,1000,0.001530500,653381.243,,,,,,389,323,,,,,,
+B-indexed,sweep,43,1000,replay_median,median,completed,1000,0.001541875,648561.000,,,,,,,,,,,,,
+B-indexed,sweep,43,1000,latency_instrumented,1,completed,1000,0.001807834,,1.500,4.000,6.375,800,666,389,323,510,510,442,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,sweep,43,1000,memory,1,completed,1000,,,,,,,,389,323,,,,,381256,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=218156
+B-indexed,sweep,44,1000,replay,1,completed,1000,0.001533917,651925.766,,,,,,418,329,,,,,,
+B-indexed,sweep,44,1000,replay,2,completed,1000,0.001682083,594500.983,,,,,,418,329,,,,,,
+B-indexed,sweep,44,1000,replay,3,completed,1000,0.001561625,640358.606,,,,,,418,329,,,,,,
+B-indexed,sweep,44,1000,replay,4,completed,1000,0.001560625,640768.931,,,,,,418,329,,,,,,
+B-indexed,sweep,44,1000,replay,5,completed,1000,0.001524250,656060.373,,,,,,418,329,,,,,,
+B-indexed,sweep,44,1000,replay_median,median,completed,1000,0.001560625,640768.931,,,,,,,,,,,,,
+B-indexed,sweep,44,1000,latency_instrumented,1,completed,1000,0.001802667,,1.459,4.042,6.250,800,647,418,329,483,483,419,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,sweep,44,1000,memory,1,completed,1000,,,,,,,,418,329,,,,,358616,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=214100
+B-indexed,sweep,42,10000,replay,1,completed,10000,0.015803583,632767.897,,,,,,3938,978,,,,,,
+B-indexed,sweep,42,10000,replay,2,completed,10000,0.016356583,611374.638,,,,,,3938,978,,,,,,
+B-indexed,sweep,42,10000,replay,3,completed,10000,0.017473375,572299.283,,,,,,3938,978,,,,,,
+B-indexed,sweep,42,10000,replay,4,completed,10000,0.015540500,643479.940,,,,,,3938,978,,,,,,
+B-indexed,sweep,42,10000,replay,5,completed,10000,0.016471542,607107.701,,,,,,3938,978,,,,,,
+B-indexed,sweep,42,10000,replay_median,median,completed,10000,0.016356583,611374.638,,,,,,,,,,,,,
+B-indexed,sweep,42,10000,latency_instrumented,1,completed,10000,0.020830833,,1.500,5.125,7.917,8000,1959,3938,978,5035,5035,1954,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,sweep,42,10000,memory,1,completed,10000,,,,,,,,3938,978,,,,,2131888,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=1200196
+B-indexed,sweep,43,10000,replay,1,completed,10000,0.015271041,654834.207,,,,,,3998,984,,,,,,
+B-indexed,sweep,43,10000,replay,2,completed,10000,0.015991458,625333.851,,,,,,3998,984,,,,,,
+B-indexed,sweep,43,10000,replay,3,completed,10000,0.016447916,607979.759,,,,,,3998,984,,,,,,
+B-indexed,sweep,43,10000,replay,4,completed,10000,0.015603792,640869.861,,,,,,3998,984,,,,,,
+B-indexed,sweep,43,10000,replay,5,completed,10000,0.015872625,630015.514,,,,,,3998,984,,,,,,
+B-indexed,sweep,43,10000,replay_median,median,completed,10000,0.015872625,630015.514,,,,,,,,,,,,,
+B-indexed,sweep,43,10000,latency_instrumented,1,completed,10000,0.019596958,,1.500,4.125,6.166,8000,1966,3998,984,4997,4997,1977,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,sweep,43,10000,memory,1,completed,10000,,,,,,,,3998,984,,,,,2135920,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=1212404
+B-indexed,sweep,44,10000,replay,1,completed,10000,0.015589875,641441.962,,,,,,3967,983,,,,,,
+B-indexed,sweep,44,10000,replay,2,completed,10000,0.015751625,634855.134,,,,,,3967,983,,,,,,
+B-indexed,sweep,44,10000,replay,3,completed,10000,0.015750959,634881.978,,,,,,3967,983,,,,,,
+B-indexed,sweep,44,10000,replay,4,completed,10000,0.016171167,618384.560,,,,,,3967,983,,,,,,
+B-indexed,sweep,44,10000,replay,5,completed,10000,0.016180875,618013.549,,,,,,3967,983,,,,,,
+B-indexed,sweep,44,10000,replay_median,median,completed,10000,0.015751625,634855.134,,,,,,,,,,,,,
+B-indexed,sweep,44,10000,latency_instrumented,1,completed,10000,0.018266084,,1.458,3.917,5.958,8000,1967,3967,983,5055,5055,2006,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,sweep,44,10000,memory,1,completed,10000,,,,,,,,3967,983,,,,,2133776,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=1207228
+B-indexed,sweep,42,100000,replay,1,completed,100000,0.176837291,565491.585,,,,,,39936,1000,,,,,,
+B-indexed,sweep,42,100000,replay,2,completed,100000,0.190511458,524902.812,,,,,,39936,1000,,,,,,
+B-indexed,sweep,42,100000,replay,3,completed,100000,0.183384583,545302.110,,,,,,39936,1000,,,,,,
+B-indexed,sweep,42,100000,replay,4,completed,100000,0.190623459,524594.405,,,,,,39936,1000,,,,,,
+B-indexed,sweep,42,100000,replay,5,completed,100000,0.179961792,555673.507,,,,,,39936,1000,,,,,,
+B-indexed,sweep,42,100000,replay_median,median,completed,100000,0.183384583,545302.110,,,,,,,,,,,,,
+B-indexed,sweep,42,100000,latency_instrumented,1,completed,100000,0.215724459,,1.583,5.125,7.792,80000,2000,39936,1000,50035,50035,10971,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,sweep,42,100000,memory,1,completed,100000,,,,,,,,39936,1000,,,,,17217008,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=9590068
+B-indexed,sweep,43,100000,replay,1,completed,100000,0.156932959,637214.774,,,,,,40076,1000,,,,,,
+B-indexed,sweep,43,100000,replay,2,completed,100000,0.181193709,551895.541,,,,,,40076,1000,,,,,,
+B-indexed,sweep,43,100000,replay,3,completed,100000,0.173202208,577359.845,,,,,,40076,1000,,,,,,
+B-indexed,sweep,43,100000,replay,4,completed,100000,0.175919542,568441.680,,,,,,40076,1000,,,,,,
+B-indexed,sweep,43,100000,replay,5,completed,100000,0.185155417,540086.818,,,,,,40076,1000,,,,,,
+B-indexed,sweep,43,100000,replay_median,median,completed,100000,0.175919542,568441.680,,,,,,,,,,,,,
+B-indexed,sweep,43,100000,latency_instrumented,1,completed,100000,0.191911083,,1.458,4.416,6.750,80000,2000,40076,1000,49934,49934,11010,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,sweep,43,100000,memory,1,completed,100000,,,,,,,,40076,1000,,,,,17232504,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=9643220
+B-indexed,sweep,44,100000,replay,1,completed,100000,0.157697042,634127.303,,,,,,40001,1000,,,,,,
+B-indexed,sweep,44,100000,replay,2,completed,100000,0.161190167,620385.237,,,,,,40001,1000,,,,,,
+B-indexed,sweep,44,100000,replay,3,completed,100000,0.186005750,537617.789,,,,,,40001,1000,,,,,,
+B-indexed,sweep,44,100000,replay,4,completed,100000,0.161595125,618830.550,,,,,,40001,1000,,,,,,
+B-indexed,sweep,44,100000,replay,5,completed,100000,0.161311958,619916.845,,,,,,40001,1000,,,,,,
+B-indexed,sweep,44,100000,replay_median,median,completed,100000,0.161311958,619916.845,,,,,,,,,,,,,
+B-indexed,sweep,44,100000,latency_instrumented,1,completed,100000,0.189852125,,1.458,4.291,6.625,80000,2000,40001,1000,50037,50037,11038,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,sweep,44,100000,memory,1,completed,100000,,,,,,,,40001,1000,,,,,17206400,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=9608676
+B-indexed,cancel_churn,42,1000,replay,1,completed,1000,0.000930833,1074306.506,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,1000,replay,2,completed,1000,0.000941416,1062229.710,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,1000,replay,3,completed,1000,0.000931541,1073490.091,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,1000,replay,4,completed,1000,0.000945542,1057594.472,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,1000,replay,5,completed,1000,0.000933125,1071667.812,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,1000,replay_median,median,completed,1000,0.000933125,1071667.812,,,,,,,,,,,,,
+B-indexed,cancel_churn,42,1000,latency_instrumented,1,completed,1000,0.001121208,,1.104,1.250,1.333,1,1,0,0,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,cancel_churn,42,1000,memory,1,completed,1000,,,,,,,,0,0,,,,,1288,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=644
+B-indexed,cancel_churn,43,1000,replay,1,completed,1000,0.000939333,1064585.194,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,1000,replay,2,completed,1000,0.000946375,1056663.565,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,1000,replay,3,completed,1000,0.000945416,1057735.444,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,1000,replay,4,completed,1000,0.000950375,1052216.242,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,1000,replay,5,completed,1000,0.000935917,1068470.857,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,1000,replay_median,median,completed,1000,0.000945416,1057735.444,,,,,,,,,,,,,
+B-indexed,cancel_churn,43,1000,latency_instrumented,1,completed,1000,0.001109000,,1.063,1.291,1.333,1,1,0,0,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,cancel_churn,43,1000,memory,1,completed,1000,,,,,,,,0,0,,,,,1288,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=644
+B-indexed,cancel_churn,44,1000,replay,1,completed,1000,0.000954208,1047989.512,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,1000,replay,2,completed,1000,0.000944458,1058808.325,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,1000,replay,3,completed,1000,0.000934875,1069661.733,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,1000,replay,4,completed,1000,0.000937541,1066620.002,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,1000,replay,5,completed,1000,0.000928875,1076571.120,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,1000,replay_median,median,completed,1000,0.000937541,1066620.002,,,,,,,,,,,,,
+B-indexed,cancel_churn,44,1000,latency_instrumented,1,completed,1000,0.001094375,,1.042,1.250,1.333,1,1,0,0,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,cancel_churn,44,1000,memory,1,completed,1000,,,,,,,,0,0,,,,,1288,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=644
+B-indexed,cancel_churn,42,10000,replay,1,completed,10000,0.009484334,1054370.294,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,10000,replay,2,completed,10000,0.009385125,1065515.915,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,10000,replay,3,completed,10000,0.009157583,1091991.194,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,10000,replay,4,completed,10000,0.009407041,1063033.535,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,10000,replay,5,completed,10000,0.009334458,1071299.482,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,10000,replay_median,median,completed,10000,0.009385125,1065515.915,,,,,,,,,,,,,
+B-indexed,cancel_churn,42,10000,latency_instrumented,1,completed,10000,0.010893458,,1.000,1.291,1.458,1,1,0,0,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,cancel_churn,42,10000,memory,1,completed,10000,,,,,,,,0,0,,,,,1288,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=644
+B-indexed,cancel_churn,43,10000,replay,1,completed,10000,0.009439292,1059401.487,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,10000,replay,2,completed,10000,0.009374459,1066728.226,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,10000,replay,3,completed,10000,0.009367333,1067539.712,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,10000,replay,4,completed,10000,0.009377834,1066344.320,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,10000,replay,5,completed,10000,0.009373709,1066813.570,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,10000,replay_median,median,completed,10000,0.009374459,1066728.226,,,,,,,,,,,,,
+B-indexed,cancel_churn,43,10000,latency_instrumented,1,completed,10000,0.010976042,,1.083,1.250,1.292,1,1,0,0,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,cancel_churn,43,10000,memory,1,completed,10000,,,,,,,,0,0,,,,,1288,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=644
+B-indexed,cancel_churn,44,10000,replay,1,completed,10000,0.009424875,1061022.027,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,10000,replay,2,completed,10000,0.009429417,1060510.956,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,10000,replay,3,completed,10000,0.009412750,1062388.779,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,10000,replay,4,completed,10000,0.009397625,1064098.643,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,10000,replay,5,completed,10000,0.009409375,1062769.848,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,10000,replay_median,median,completed,10000,0.009412750,1062388.779,,,,,,,,,,,,,
+B-indexed,cancel_churn,44,10000,latency_instrumented,1,completed,10000,0.011085750,,1.125,1.291,1.333,1,1,0,0,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,cancel_churn,44,10000,memory,1,completed,10000,,,,,,,,0,0,,,,,1288,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=644
+B-indexed,cancel_churn,42,100000,replay,1,completed,100000,0.094976666,1052890.191,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,100000,replay,2,completed,100000,0.095680458,1045145.499,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,100000,replay,3,completed,100000,0.094471625,1058518.894,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,100000,replay,4,completed,100000,0.094090125,1062810.789,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,100000,replay,5,completed,100000,0.095296125,1049360.611,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,42,100000,replay_median,median,completed,100000,0.094976666,1052890.191,,,,,,,,,,,,,
+B-indexed,cancel_churn,42,100000,latency_instrumented,1,completed,100000,0.110471042,,1.042,1.291,1.375,1,1,0,0,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,cancel_churn,42,100000,memory,1,completed,100000,,,,,,,,0,0,,,,,1288,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=644
+B-indexed,cancel_churn,43,100000,replay,1,completed,100000,0.094317958,1060243.479,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,100000,replay,2,completed,100000,0.096014375,1041510.711,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,100000,replay,3,completed,100000,0.095950167,1042207.670,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,100000,replay,4,completed,100000,0.096138459,1040166.454,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,100000,replay,5,completed,100000,0.096185042,1039662.695,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,43,100000,replay_median,median,completed,100000,0.096014375,1041510.711,,,,,,,,,,,,,
+B-indexed,cancel_churn,43,100000,latency_instrumented,1,completed,100000,0.112882333,,1.083,1.292,1.500,1,1,0,0,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,cancel_churn,43,100000,memory,1,completed,100000,,,,,,,,0,0,,,,,1344,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=700
+B-indexed,cancel_churn,44,100000,replay,1,completed,100000,0.095037208,1052219.463,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,100000,replay,2,completed,100000,0.095672000,1045237.896,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,100000,replay,3,completed,100000,0.094452333,1058735.098,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,100000,replay,4,completed,100000,0.094686958,1056111.656,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,100000,replay,5,completed,100000,0.096697958,1034148.001,,,,,,0,0,,,,,,
+B-indexed,cancel_churn,44,100000,replay_median,median,completed,100000,0.095037208,1052219.463,,,,,,,,,,,,,
+B-indexed,cancel_churn,44,100000,latency_instrumented,1,completed,100000,0.111562709,,1.042,1.292,1.500,1,1,0,0,0,0,0,0,,nearest-rank percentiles; instrumentation excluded from primary timing
+B-indexed,cancel_churn,44,100000,memory,1,completed,100000,,,,,,,,0,0,,,,,1288,tracemalloc; pre-generated input excluded; live book and current event result included; ending traced bytes=644
