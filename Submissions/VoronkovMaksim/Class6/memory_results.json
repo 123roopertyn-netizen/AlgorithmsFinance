@@ -1,0 +1,41 @@
+{
+  "python": "3.12.14",
+  "paths": 1000000,
+  "seed": 42,
+  "S0": 100,
+  "K": 100,
+  "r": 0.04,
+  "sigma": 0.2,
+  "T": 1,
+  "timeout_seconds": 60,
+  "pricer": "price_call_mc_fast",
+  "generator": "normal_draws",
+  "memory": "Peak Python allocations traced from before draw generation through pricing.",
+  "runtime": "Single traced wall time for generation and pricing; excludes imports, process startup and output.",
+  "space": "Streaming holds RNG state, the current draw and a fixed number of accumulators (O(1)). The stored list holds all m draws (O(m)).",
+  "configurations": {
+    "streamed": {
+      "status": "completed",
+      "peak_bytes": 3372,
+      "peak_MiB": 0.003215789794921875,
+      "traced_seconds": 1.1721443999558687,
+      "estimate": 9.914382974964427,
+      "standard_error": 0.014401733646960005
+    },
+    "stored": {
+      "status": "completed",
+      "peak_bytes": 32449672,
+      "peak_MiB": 30.94641876220703,
+      "traced_seconds": 2.0336626999778673,
+      "estimate": 9.914382974964427,
+      "standard_error": 0.014401733646960005
+    }
+  },
+  "agreement_absolute_tolerance": 1e-12,
+  "agree": true,
+  "streaming_savings": {
+    "bytes": 32446300,
+    "MiB": 30.94320297241211,
+    "percent_of_stored": 99.9896085236239
+  }
+}
